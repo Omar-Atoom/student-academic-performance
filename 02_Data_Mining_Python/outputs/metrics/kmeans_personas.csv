@@ -1,0 +1,5 @@
+cluster_id,count,pct_of_total,mean_G3,fail_rate_pct,mean_studytime,mean_failures,mean_absences,mean_alcohol,mean_parent_edu,persona_label
+2,357,34.2,13.2,9.8,2.14,0.05,3.53,1.44,3.45,Persona 1: High-Achieving Supported Scholars
+0,404,38.7,11.25,17.82,2.05,0.1,3.74,1.5,1.71,Persona 2: Steady Moderate Performers
+3,186,17.82,10.73,25.81,1.69,0.17,7.57,3.44,2.73,Persona 3: Social & Lifestyle-Distracted Learners
+1,97,9.29,6.02,77.32,1.53,1.93,4.66,2.21,1.81,Persona 4: High-Risk Chronic Failure & Absence Cohort

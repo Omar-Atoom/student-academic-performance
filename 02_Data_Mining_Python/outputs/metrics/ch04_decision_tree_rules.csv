@@ -1,0 +1,8 @@
+rule_id,rule_if_then,predicted_outcome,test_covers,test_correct,test_coverage,test_accuracy,full_covers,full_coverage,full_accuracy
+R7,IF failures > 0.5 AND absences > 0.5 AND failures > 1.5 THEN At-Risk (Fail),At-Risk (Fail),10,8,0.0467,0.8,42,0.0402,0.6905
+R5,IF failures > 0.5 AND absences <= 0.5 THEN At-Risk (Fail),At-Risk (Fail),9,3,0.0421,0.3333,55,0.0527,0.6727
+R2,IF failures <= 0.5 AND subject!=Math AND higher_ed=yes THEN Pass,Pass,103,98,0.4813,0.9515,513,0.4914,0.9279
+R3,IF failures <= 0.5 AND subject=Math AND schoolsup=no THEN Pass,Pass,55,43,0.257,0.7818,272,0.2605,0.7794
+R1,IF failures <= 0.5 AND subject!=Math AND higher_ed=no THEN Pass,Pass,5,4,0.0234,0.8,36,0.0345,0.6111
+R6,IF failures > 0.5 AND absences > 0.5 AND failures <= 1.5 THEN Pass,Pass,18,9,0.0841,0.5,86,0.0824,0.593
+R4,IF failures <= 0.5 AND subject=Math AND schoolsup=yes THEN Pass,Pass,14,9,0.0654,0.6429,40,0.0383,0.55

@@ -1,0 +1,11 @@
+scenario,model,accuracy,macro_f1,weighted_f1
+Scenario A (Early Warning - No G1/G2),Logistic Regression,0.528,0.5247,0.5285
+Scenario A (Early Warning - No G1/G2),Decision Tree,0.4159,0.4109,0.419
+Scenario A (Early Warning - No G1/G2),Random Forest,0.5514,0.5483,0.5511
+Scenario A (Early Warning - No G1/G2),Gradient Boosting,0.5421,0.5099,0.5391
+Scenario A (Early Warning - No G1/G2),MLP Neural Net,0.5561,0.5271,0.5516
+Scenario B (Mid-Semester - With G1/G2),Logistic Regression,0.8411,0.8386,0.8413
+Scenario B (Mid-Semester - With G1/G2),Decision Tree,0.7804,0.78,0.7803
+Scenario B (Mid-Semester - With G1/G2),Random Forest,0.8505,0.8476,0.851
+Scenario B (Mid-Semester - With G1/G2),Gradient Boosting,0.8551,0.8473,0.855
+Scenario B (Mid-Semester - With G1/G2),MLP Neural Net,0.7757,0.7629,0.7736

@@ -1,0 +1,6 @@
+metric,mean_distance,std_distance,min_distance,max_distance,pearson_corr_with_ch02_mixed
+Ch02_Mixed_Type_Dissimilarity,0.3256,0.0686,0.1534,0.4905,1.0
+L1_Manhattan,10.264,4.6712,1.1111,25.5573,0.5313
+L2_Euclidean,4.3493,1.4617,1.1111,8.5596,0.5397
+Linf_Supremum,2.5499,0.6852,1.1111,3.9223,0.4251
+Cosine_Distance,1.03,0.3612,0.036,1.755,0.3867

@@ -1,0 +1,12 @@
+attribute,categories,chi2_stat,dof,p_value,cramers_v,significant_0_05,significant_0_001
+has_prior_failures,2,142.0503,1,0.0,0.3689,True,True
+higher,2,49.8109,1,0.0,0.2184,True,True
+subject,2,43.7944,1,0.0,0.2048,True,True
+school,2,18.2013,1,2e-05,0.132,True,True
+guardian,3,10.2106,2,0.006064,0.0989,True,False
+Mjob,5,6.556,4,0.161294,0.0792,False,False
+romantic,2,6.4408,1,0.011153,0.0785,True,False
+address,2,5.6756,1,0.017202,0.0737,True,False
+Fjob,5,3.6585,4,0.45419,0.0592,False,False
+internet,2,3.5191,1,0.060666,0.0581,False,False
+schoolsup,2,1.2634,1,0.261,0.0348,False,False

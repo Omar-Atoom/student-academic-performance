@@ -1,0 +1,68 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "material-icon-theme.activeIconPack": "react",
+  "material-icon-theme.folders.associations": {
+    "01_Presentation_and_Submission": "images",
+    "02_Data_Mining_Python": "python",
+    "03_Course_Templates_Archive": "archive",
+    "Reports_and_Submission": "docs",
+    "data": "database",
+    "src": "src",
+    "outputs": "dist",
+    "notebooks": "docs",
+    "dashboard": "views",
+    "api": "api",
+    "lib": "core",
+    "ui": "components"
+  },
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.stickyScroll.enabled": true,
+  "editor.minimap.enabled": true,
+  "better-comments.tags": [
+    {
+      "tag": "*",
+      "color": "#34D399",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "tag": "!",
+      "color": "#FB7185",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "tag": "?",
+      "color": "#38BDF8",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "TODO",
+      "color": "#FBBF24",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": true,
+      "italic": false
+    }
+  ],
+  "files.exclude": {
+    "**/.next": true,
+    "**/node_modules": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/.vercel": true,
+    "**/*.pyc": true
+  }
+}

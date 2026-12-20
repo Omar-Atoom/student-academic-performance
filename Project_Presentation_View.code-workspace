@@ -1,0 +1,104 @@
+{
+  "folders": [
+    {
+      "name": "📖 00 — دليل الشرح والعرض والتسليم (Presentation & Guide)",
+      "path": "01_Presentation_and_Submission"
+    },
+    {
+      "name": "🏠 01 — الفرونت إند: الهيكل الرئيسي (App Shell)",
+      "path": "frontend/src/app"
+    },
+    {
+      "name": "🎨 02 — الفرونت إند: التبويبات الـ 7 (Dashboard Tabs)",
+      "path": "frontend/src/components/dashboard"
+    },
+    {
+      "name": "✨ 03 — الفرونت إند: مكوّنات التصميم (UI Kit)",
+      "path": "frontend/src/components/ui"
+    },
+    {
+      "name": "⚙️ 04 — الباك إند: نقاط الـ API الخمسة (Backend APIs)",
+      "path": "frontend/src/app/api"
+    },
+    {
+      "name": "🧠 05 — الباك إند: محرك التنبؤ والاتصال (ML & Client)",
+      "path": "frontend/src/lib"
+    },
+    {
+      "name": "🐍 06 — تنقيب البيانات والنماذج (Python Data Mining)",
+      "path": "02_Data_Mining_Python/src"
+    },
+    {
+      "name": "📊 07 — بيانات UCI والمخرجات (Data & Outputs)",
+      "path": "02_Data_Mining_Python/data"
+    }
+  ],
+  "settings": {
+    "workbench.iconTheme": "material-icon-theme",
+    "material-icon-theme.activeIconPack": "react",
+    "material-icon-theme.folders.associations": {
+      "01_Presentation_and_Submission": "images",
+      "02_Data_Mining_Python": "python",
+      "03_Course_Templates_Archive": "archive",
+      "Reports_and_Submission": "docs",
+      "data": "database",
+      "src": "src",
+      "outputs": "dist",
+      "notebooks": "docs",
+      "dashboard": "views",
+      "api": "api",
+      "lib": "core",
+      "ui": "components"
+    },
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.stickyScroll.enabled": true,
+    "editor.minimap.enabled": true,
+    "better-comments.tags": [
+      {
+        "tag": "*",
+        "color": "#34D399",
+        "strikethrough": false,
+        "underline": false,
+        "backgroundColor": "transparent",
+        "bold": true,
+        "italic": false
+      },
+      {
+        "tag": "!",
+        "color": "#FB7185",
+        "strikethrough": false,
+        "underline": false,
+        "backgroundColor": "transparent",
+        "bold": true,
+        "italic": false
+      },
+      {
+        "tag": "?",
+        "color": "#38BDF8",
+        "strikethrough": false,
+        "underline": false,
+        "backgroundColor": "transparent",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "tag": "TODO",
+        "color": "#FBBF24",
+        "strikethrough": false,
+        "underline": false,
+        "backgroundColor": "transparent",
+        "bold": true,
+        "italic": false
+      }
+    ],
+    "files.exclude": {
+      "**/.next": true,
+      "**/node_modules": true,
+      "**/.venv": true,
+      "**/__pycache__": true,
+      "**/.vercel": true,
+      "**/*.pyc": true
+    }
+  }
+}

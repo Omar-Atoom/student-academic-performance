@@ -1,0 +1,12 @@
+{
+  "name": "Student Academic Performance Prediction",
+  "short_name": "Student Perf",
+  "description": "Interactive Educational Data Mining Platform & Early-Warning Predictor",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1117",
+  "theme_color": "#0F1117",
+  "lang": "ar",
+  "dir": "rtl",
+  "orientation": "portrait-primary"
+}

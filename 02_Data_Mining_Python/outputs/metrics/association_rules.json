@@ -1,0 +1,128 @@
+[
+  {
+    "antecedent": "failures>=1 AND subject=Math",
+    "consequent": "Outcome=Fail",
+    "support": 0.0498,
+    "confidence": 0.6265,
+    "lift": 2.8438,
+    "conviction": 2.088,
+    "rule_count": 52
+  },
+  {
+    "antecedent": "failures>=1 AND romantic=yes",
+    "consequent": "Outcome=Fail",
+    "support": 0.0489,
+    "confidence": 0.622,
+    "lift": 2.8231,
+    "conviction": 2.062,
+    "rule_count": 51
+  },
+  {
+    "antecedent": "failures>=1 AND goout_high",
+    "consequent": "Outcome=Fail",
+    "support": 0.0498,
+    "confidence": 0.6118,
+    "lift": 2.7769,
+    "conviction": 2.008,
+    "rule_count": 52
+  },
+  {
+    "antecedent": "failures>=1 AND studytime<=1",
+    "consequent": "Outcome=Fail",
+    "support": 0.046,
+    "confidence": 0.6,
+    "lift": 2.7235,
+    "conviction": 1.949,
+    "rule_count": 48
+  },
+  {
+    "antecedent": "absences<10 AND failures>=1",
+    "consequent": "Outcome=Fail",
+    "support": 0.0738,
+    "confidence": 0.5746,
+    "lift": 2.6083,
+    "conviction": 1.833,
+    "rule_count": 77
+  },
+  {
+    "antecedent": "alcohol_high AND failures>=1",
+    "consequent": "Outcome=Fail",
+    "support": 0.0402,
+    "confidence": 0.5526,
+    "lift": 2.5085,
+    "conviction": 1.743,
+    "rule_count": 42
+  },
+  {
+    "antecedent": "failures>=1 AND parent_edu_low",
+    "consequent": "Outcome=Fail",
+    "support": 0.0402,
+    "confidence": 0.5526,
+    "lift": 2.5085,
+    "conviction": 1.743,
+    "rule_count": 42
+  },
+  {
+    "antecedent": "failures>=1",
+    "consequent": "Outcome=Fail",
+    "support": 0.0967,
+    "confidence": 0.5519,
+    "lift": 2.5052,
+    "conviction": 1.74,
+    "rule_count": 101
+  },
+  {
+    "antecedent": "failures>=1 AND studytime=2",
+    "consequent": "Outcome=Fail",
+    "support": 0.0421,
+    "confidence": 0.5432,
+    "lift": 2.4657,
+    "conviction": 1.707,
+    "rule_count": 44
+  },
+  {
+    "antecedent": "higher_ed=no",
+    "consequent": "Outcome=Fail",
+    "support": 0.0441,
+    "confidence": 0.5169,
+    "lift": 2.3461,
+    "conviction": 1.614,
+    "rule_count": 46
+  },
+  {
+    "antecedent": "failures>=1 AND subject=Portuguese",
+    "consequent": "Outcome=Fail",
+    "support": 0.0469,
+    "confidence": 0.49,
+    "lift": 2.2242,
+    "conviction": 1.529,
+    "rule_count": 49
+  },
+  {
+    "antecedent": "goout_high AND subject=Math",
+    "consequent": "Outcome=Fail",
+    "support": 0.0603,
+    "confidence": 0.4532,
+    "lift": 2.0573,
+    "conviction": 1.426,
+    "rule_count": 63
+  },
+  {
+    "antecedent": "parent_edu_high AND studytime>=3",
+    "consequent": "Outcome=HighPerformer",
+    "support": 0.0479,
+    "confidence": 0.4762,
+    "lift": 1.691,
+    "conviction": 1.371,
+    "rule_count": 50
+  },
+  {
+    "antecedent": "failures=0 AND studytime>=3",
+    "consequent": "Outcome=HighPerformer",
+    "support": 0.0891,
+    "confidence": 0.4604,
+    "lift": 1.6349,
+    "conviction": 1.331,
+    "rule_count": 93
+  }
+]

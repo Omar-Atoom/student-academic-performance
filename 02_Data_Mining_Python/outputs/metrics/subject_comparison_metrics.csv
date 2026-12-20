@@ -1,0 +1,5 @@
+dataset_scope,scenario,binary_accuracy,binary_f1_at_risk,binary_roc_auc,reg_rmse,reg_mae,reg_r2
+Math (n=395),Scenario A (Early),0.7468,0.5455,0.7206,4.0258,2.9176,0.2344
+Math (n=395),Scenario B (Mid-Sem),0.8987,0.8519,0.9753,1.404,0.8812,0.9069
+Portuguese (n=649),Scenario A (Early),0.8077,0.3243,0.805,3.1156,2.2014,0.2349
+Portuguese (n=649),Scenario B (Mid-Sem),0.8846,0.6939,0.9445,1.5037,0.9247,0.8218

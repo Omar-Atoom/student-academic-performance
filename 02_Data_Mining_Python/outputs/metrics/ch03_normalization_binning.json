@@ -1,0 +1,90 @@
+{
+  "normalization_comparison": [
+    {
+      "attribute": "absences",
+      "raw_min": 0.0,
+      "raw_max": 75.0,
+      "raw_mean": 4.4349,
+      "raw_std": 6.207,
+      "min_max_range": [
+        0.0,
+        1.0
+      ],
+      "z_score_range": [
+        -0.7145,
+        11.3686
+      ],
+      "decimal_scaling_j": 2,
+      "decimal_scaling_range": [
+        0.0,
+        0.75
+      ]
+    },
+    {
+      "attribute": "G3",
+      "raw_min": 0.0,
+      "raw_max": 20.0,
+      "raw_mean": 11.342,
+      "raw_std": 3.8629,
+      "min_max_range": [
+        0.0,
+        1.0
+      ],
+      "z_score_range": [
+        -2.9361,
+        2.2413
+      ],
+      "decimal_scaling_j": 2,
+      "decimal_scaling_range": [
+        0.0,
+        0.2
+      ]
+    }
+  ],
+  "absences_equal_width_bins": [
+    {
+      "bin": "(-0.076, 25.0]",
+      "count": 1033,
+      "bin_mean": 4.06,
+      "bin_min": 0.0,
+      "bin_max": 25.0
+    },
+    {
+      "bin": "(25.0, 50.0]",
+      "count": 8,
+      "bin_mean": 31.25,
+      "bin_min": 26.0,
+      "bin_max": 40.0
+    },
+    {
+      "bin": "(50.0, 75.0]",
+      "count": 3,
+      "bin_mean": 61.67,
+      "bin_min": 54.0,
+      "bin_max": 75.0
+    }
+  ],
+  "absences_equal_frequency_bins": [
+    {
+      "bin": "Bin 1 (Low)",
+      "count": 348,
+      "bin_mean": 0.0,
+      "bin_min": 0.0,
+      "bin_max": 0.0
+    },
+    {
+      "bin": "Bin 2 (Mid)",
+      "count": 348,
+      "bin_mean": 2.7,
+      "bin_min": 0.0,
+      "bin_max": 4.0
+    },
+    {
+      "bin": "Bin 3 (High)",
+      "count": 348,
+      "bin_mean": 10.61,
+      "bin_min": 4.0,
+      "bin_max": 75.0
+    }
+  ]
+}

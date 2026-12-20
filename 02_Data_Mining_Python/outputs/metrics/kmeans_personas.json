@@ -1,0 +1,110 @@
+{
+  "features_used": [
+    "studytime",
+    "failures",
+    "absences",
+    "goout",
+    "Dalc",
+    "Walc",
+    "Medu",
+    "Fedu",
+    "G3"
+  ],
+  "k_sweep": [
+    {
+      "k": 2,
+      "inertia": 7859.59,
+      "silhouette": 0.2113
+    },
+    {
+      "k": 3,
+      "inertia": 6840.97,
+      "silhouette": 0.1597
+    },
+    {
+      "k": 4,
+      "inertia": 6162.8,
+      "silhouette": 0.1644
+    },
+    {
+      "k": 5,
+      "inertia": 5735.97,
+      "silhouette": 0.1712
+    },
+    {
+      "k": 6,
+      "inertia": 5334.67,
+      "silhouette": 0.165
+    },
+    {
+      "k": 7,
+      "inertia": 5033.36,
+      "silhouette": 0.1575
+    },
+    {
+      "k": 8,
+      "inertia": 4794.97,
+      "silhouette": 0.1464
+    }
+  ],
+  "chosen_k": 4,
+  "chosen_silhouette": 0.1644,
+  "pca_explained_variance_ratio": [
+    0.2445,
+    0.2012
+  ],
+  "personas": [
+    {
+      "cluster_id": 2,
+      "count": 357,
+      "pct_of_total": 34.2,
+      "mean_G3": 13.2,
+      "fail_rate_pct": 9.8,
+      "mean_studytime": 2.14,
+      "mean_failures": 0.05,
+      "mean_absences": 3.53,
+      "mean_alcohol": 1.44,
+      "mean_parent_edu": 3.45,
+      "persona_label": "Persona 1: High-Achieving Supported Scholars"
+    },
+    {
+      "cluster_id": 0,
+      "count": 404,
+      "pct_of_total": 38.7,
+      "mean_G3": 11.25,
+      "fail_rate_pct": 17.82,
+      "mean_studytime": 2.05,
+      "mean_failures": 0.1,
+      "mean_absences": 3.74,
+      "mean_alcohol": 1.5,
+      "mean_parent_edu": 1.71,
+      "persona_label": "Persona 2: Steady Moderate Performers"
+    },
+    {
+      "cluster_id": 3,
+      "count": 186,
+      "pct_of_total": 17.82,
+      "mean_G3": 10.73,
+      "fail_rate_pct": 25.81,
+      "mean_studytime": 1.69,
+      "mean_failures": 0.17,
+      "mean_absences": 7.57,
+      "mean_alcohol": 3.44,
+      "mean_parent_edu": 2.73,
+      "persona_label": "Persona 3: Social & Lifestyle-Distracted Learners"
+    },
+    {
+      "cluster_id": 1,
+      "count": 97,
+      "pct_of_total": 9.29,
+      "mean_G3": 6.02,
+      "fail_rate_pct": 77.32,
+      "mean_studytime": 1.53,
+      "mean_failures": 1.93,
+      "mean_absences": 4.66,
+      "mean_alcohol": 2.21,
+      "mean_parent_edu": 1.81,
+      "persona_label": "Persona 4: High-Risk Chronic Failure & Absence Cohort"
+    }
+  ]
+}

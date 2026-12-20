@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@property --beam-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #0f1117;
+    color: #f4f4f5;
+  }
+
+  body {
+    background-color: #0f1117;
+    color: #f4f4f5;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0f1117;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.34);
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes border-beam-rotate {
+  0% {
+    --beam-angle: 0deg;
+  }
+  100% {
+    --beam-angle: 360deg;
+  }
+}
+
+.border-beam-ring {
+  animation: border-beam-rotate var(--beam-duration, 6.5s) linear infinite;
+  background: conic-gradient(
+    from var(--beam-angle),
+    transparent 0deg,
+    transparent 265deg,
+    var(--beam-from, rgba(16, 185, 129, 0.15)) 295deg,
+    var(--beam-via, rgba(16, 185, 129, 0.95)) 328deg,
+    var(--beam-to, rgba(110, 231, 183, 0.7)) 345deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+@keyframes shiny-text-flow {
+  0% {
+    background-position: 150% center;
+  }
+  100% {
+    background-position: -150% center;
+  }
+}
+
+.shiny-text-metallic {
+  background-image: linear-gradient(
+    115deg,
+    rgba(244, 244, 245, 0.9) 0%,
+    #ffffff 45%,
+    rgba(228, 228, 231, 0.96) 55%,
+    rgba(244, 244, 245, 0.9) 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shiny-text-flow 5.5s linear infinite;
+}
+
+.shiny-badge-text {
+  background-image: linear-gradient(
+    115deg,
+    rgba(228, 228, 231, 0.9) 0%,
+    #ffffff 44%,
+    #6ee7b7 52%,
+    #ffffff 60%,
+    rgba(228, 228, 231, 0.9) 100%
+  );
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shiny-text-flow 4s linear infinite;
+}
+
+@keyframes aurora-drift {
+  0%, 100% {
+    transform: translate(-50%, 0) scale(1);
+  }
+  50% {
+    transform: translate(-48%, 12px) scale(1.05);
+  }
+}
+
+.aurora-glow {
+  animation: aurora-drift 16s ease-in-out infinite;
+}
+
+.glare-hover-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.08) 48%,
+    transparent 68%
+  );
+  transform: translateX(120%);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glare-hover-card:hover::before {
+  transform: translateX(-120%);
+}

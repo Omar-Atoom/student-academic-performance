@@ -1,0 +1,21 @@
+{
+  "math_rows": 395,
+  "portuguese_rows": 649,
+  "integrated_rows": 1044,
+  "raw_attribute_count": 33,
+  "unique_student_entities": 674,
+  "shared_student_pairs": 370,
+  "shared_student_records": 740,
+  "missing_values_total": 0,
+  "pass_count": 814,
+  "fail_at_risk_count": 230,
+  "pass_rate_pct": 77.97,
+  "fail_rate_pct": 22.03,
+  "math_pass_rate_pct": 67.09,
+  "portuguese_pass_rate_pct": 84.59,
+  "risk_tier_counts": {
+    "Medium Risk": 520,
+    "Low Risk": 294,
+    "High Risk": 230
+  }
+}

@@ -1,0 +1,1045 @@
+student_group_id,subject,G3,cluster_id,persona_label,pca_x,pca_y
+STU_0185,Math,6,2,Persona 1: High-Achieving Supported Scholars,-0.7527755467155531,1.0311050000413007
+STU_0123,Math,6,0,Persona 2: Steady Moderate Performers,0.18654385311555474,-2.2297093073188647
+STU_0039,Math,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.5169439545644177,-2.2659007404254874
+STU_0025,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.1756392652078302,-0.06739347357553058
+STU_0072,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.921221644318096,0.008103163370387712
+STU_0346,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.437251886387079,0.9221348497496852
+STU_0341,Math,11,0,Persona 2: Steady Moderate Performers,-0.513124639605846,-0.834119266403304
+STU_0121,Math,6,2,Persona 1: High-Achieving Supported Scholars,-0.7527755467155531,1.0311050000413007
+STU_0281,Math,19,2,Persona 1: High-Achieving Supported Scholars,-2.010496119625192,-0.3609229497870307
+STU_0262,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.3304330682837167,0.2023735465852684
+STU_0032,Math,9,2,Persona 1: High-Achieving Supported Scholars,-1.0805021146397835,1.074764515161503
+STU_0020,Math,12,0,Persona 2: Steady Moderate Performers,-1.2088264473876427,-1.6655319253084202
+STU_0291,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.7470963104212246,1.6829092413877653
+STU_0269,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.0073443784083922,0.7295828222002644
+STU_0254,Math,16,0,Persona 2: Steady Moderate Performers,-1.8743585309271784,-1.0415881053977205
+STU_0085,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.7935364035137144,1.7033809464798169
+STU_0087,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.7305887792106094,1.4725953904923335
+STU_0074,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.297242188331623,-0.24899170761269196
+STU_0371,Math,5,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,4.043119008925279,0.06040333932275961
+STU_0345,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.13355055179012032,1.0087988593020814
+STU_0271,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.350798180955371,0.18680715399153683
+STU_0273,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.9187825197692683,0.9459743715338823
+STU_0344,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.4355346862969731,0.30099375480904994
+STU_0342,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0164510745747117,0.3239073484361262
+STU_0005,Math,8,2,Persona 1: High-Achieving Supported Scholars,-1.504456347064857,-0.4200108256999204
+STU_0066,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.71933149843057,-1.2443767055436115
+STU_0257,Math,11,0,Persona 2: Steady Moderate Performers,-0.28458373541273735,-0.9548818089143732
+STU_0266,Math,15,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7626202708990438,1.5943303873140915
+STU_0333,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.311013484841833,0.5382209059859007
+STU_0332,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.804824038053272,4.139506764496861
+STU_0274,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.1069083412546651,2.1898596951953055
+STU_0277,Math,17,2,Persona 1: High-Achieving Supported Scholars,-2.732228273878139,0.80144120187739
+STU_0252,Math,16,2,Persona 1: High-Achieving Supported Scholars,-2.1632687253427174,0.46902861607909124
+STU_0288,Math,12,2,Persona 1: High-Achieving Supported Scholars,-1.5813441789483909,-0.23968193558784553
+STU_0314,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.016921024716417,-0.3260326765053536
+STU_0022,Math,6,0,Persona 2: Steady Moderate Performers,-0.7411621304704049,-1.2586593453985837
+STU_0290,Math,18,2,Persona 1: High-Achieving Supported Scholars,-2.369539902517945,0.8294620363978772
+STU_0293,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.1706808311698724,1.2954052487841536
+STU_0007,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.9963162230592317,0.23387827777960885
+STU_0004,Math,13,0,Persona 2: Steady Moderate Performers,-0.9623687715134789,-1.1792341108978315
+STU_0094,Math,11,0,Persona 2: Steady Moderate Performers,0.7580222043401399,-0.5189047801830675
+STU_0292,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.45659130165743067,2.3127814562237665
+STU_0278,Math,18,2,Persona 1: High-Achieving Supported Scholars,-2.215118367344448,1.3612292400400758
+STU_0258,Math,11,0,Persona 2: Steady Moderate Performers,-0.9901847303473018,-1.489543255972584
+STU_0093,Math,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1438055106835974,-0.5725432148175128
+STU_0038,Math,6,2,Persona 1: High-Achieving Supported Scholars,-1.0546767217094686,0.12148038290495314
+STU_0089,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7814824509805504,1.4599806439243326
+STU_0322,Math,20,2,Persona 1: High-Achieving Supported Scholars,-3.130999331718384,0.7350954289163691
+STU_0268,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.5846588849454566,0.7209765689542327
+STU_0031,Math,7,2,Persona 1: High-Achieving Supported Scholars,-0.42392150234270265,0.6440309258287384
+STU_0095,Math,13,0,Persona 2: Steady Moderate Performers,0.3247580590570587,-0.05559952608470836
+STU_0041,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.3621935110989598,0.07713969608096166
+STU_0282,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,2.5569941909494363,1.5881478781049676
+STU_0029,Math,11,2,Persona 1: High-Achieving Supported Scholars,0.24028425442273396,2.027598902253489
+STU_0036,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,1.9982585543588907,2.21426155311356
+STU_0048,Math,10,0,Persona 2: Steady Moderate Performers,-0.013813917449302552,-1.1932656174018121
+STU_0013,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.073204054942765,0.41420716789168366
+STU_0279,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.1705321572487652,1.0195314437526908
+STU_0284,Math,9,0,Persona 2: Steady Moderate Performers,-0.6145313611282032,-1.8378203873207348
+STU_0078,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.6323875222988162,0.24160404064318436
+STU_0047,Math,11,2,Persona 1: High-Achieving Supported Scholars,0.04052094185166869,2.1513225366472817
+STU_0056,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,4.16951455155962,0.9322022744680653
+STU_0091,Math,9,0,Persona 2: Steady Moderate Performers,-0.28495091020716545,-1.5602538112456037
+STU_0082,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,0.3382766416747395,1.6666741832633787
+STU_0042,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5519479336627161,1.6981051214069622
+STU_0099,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.3676030600082008,0.9488686149498946
+STU_0256,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,1.1362085915847964,3.384976707571747
+STU_0070,Math,6,0,Persona 2: Steady Moderate Performers,-0.592211907052676,-1.0473170227634927
+STU_0009,Math,8,0,Persona 2: Steady Moderate Performers,0.2835026585168911,-0.66162732072453
+STU_0010,Math,16,0,Persona 2: Steady Moderate Performers,-0.6949081408776202,0.06317911859623664
+STU_0312,Math,15,0,Persona 2: Steady Moderate Performers,-2.1603812604952415,-1.1387519983100198
+STU_0267,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.8554303994002568,-0.19104331491856635
+STU_0003,Math,5,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.167639438379523,-1.6872169332290885
+STU_0311,Math,14,0,Persona 2: Steady Moderate Performers,-0.08356410674431967,-0.47406330324309837
+STU_0075,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8095857745723358,2.3905989755014945
+STU_0270,Math,10,2,Persona 1: High-Achieving Supported Scholars,0.05429223836187902,1.3641099230486888
+STU_0265,Math,10,0,Persona 2: Steady Moderate Performers,-1.244883595520802,-1.000359369240705
+STU_0064,Math,11,0,Persona 2: Steady Moderate Performers,-0.7501222521841189,-0.6008816425996125
+STU_0365,Math,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.921841110852945,-3.023876487646048
+STU_0076,Math,5,2,Persona 1: High-Achieving Supported Scholars,-0.186659618794866,0.6670533365444722
+STU_0261,Math,12,0,Persona 2: Steady Moderate Performers,-0.19992861392202615,-0.1379743382328479
+STU_0260,Math,11,0,Persona 2: Steady Moderate Performers,-1.1453427372198908,-0.4532761994906717
+STU_0040,Math,6,0,Persona 2: Steady Moderate Performers,-0.024535527858443956,-0.3679689375481135
+STU_0287,Math,15,0,Persona 2: Steady Moderate Performers,-0.2949637093743421,-0.22771062123769256
+STU_0015,Math,10,0,Persona 2: Steady Moderate Performers,0.7403245611616911,-1.4418797949754225
+STU_0030,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.3564976822308579,1.3037333959850572
+STU_0092,Math,6,0,Persona 2: Steady Moderate Performers,0.4171919062243057,-0.7507985120072935
+STU_0026,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.0039530558597864,0.6695413962783524
+STU_0308,Math,10,0,Persona 2: Steady Moderate Performers,-0.1434389071908475,-1.3843037673910998
+STU_0334,Math,7,3,Persona 3: Social & Lifestyle-Distracted Learners,1.6787232874564453,2.8517463987163536
+STU_0073,Math,8,2,Persona 1: High-Achieving Supported Scholars,-0.5471725706052832,0.25584597539766984
+STU_0027,Math,18,2,Persona 1: High-Achieving Supported Scholars,-0.29887966296452634,1.9021704726016357
+STU_0097,Math,6,0,Persona 2: Steady Moderate Performers,0.9868319640935013,-0.40474949381530856
+STU_0079,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.1439858248075352,-0.1374912106562453
+STU_0286,Math,14,0,Persona 2: Steady Moderate Performers,-1.3388042506731281,-0.5727073395784492
+STU_0001,Math,10,0,Persona 2: Steady Moderate Performers,-0.6918484894083465,-2.6831045929566875
+STU_0298,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.387901316725367,0.7185497960979755
+STU_0059,Math,10,0,Persona 2: Steady Moderate Performers,0.10782123383800761,-1.1163652900266183
+STU_0086,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.7415500786052824,1.7535475086548014
+STU_0081,Math,8,2,Persona 1: High-Achieving Supported Scholars,-0.9656912714016445,0.6858810201491109
+STU_0328,Math,5,3,Persona 3: Social & Lifestyle-Distracted Learners,3.648948022840914,3.787187565328592
+STU_0329,Math,17,2,Persona 1: High-Achieving Supported Scholars,-2.5327623091492883,1.2294651775465235
+STU_0276,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.447151073539847,1.2188860615965904
+STU_0024,Math,6,0,Persona 2: Steady Moderate Performers,0.6689491974216164,0.2607635737519084
+STU_0255,Math,18,2,Persona 1: High-Achieving Supported Scholars,-1.7678447014457563,1.0490379328479318
+STU_0011,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.6651983325863955,0.13017733673749463
+STU_0021,Math,8,0,Persona 2: Steady Moderate Performers,-1.3016181553901947,-1.3062694943282038
+STU_0319,Math,18,2,Persona 1: High-Achieving Supported Scholars,-2.147874037723427,0.3400372774805706
+STU_0253,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,0.6701609930386307,3.2809236383288654
+STU_0100,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.7835367369072614,1.7297768815093781
+STU_0283,Math,19,2,Persona 1: High-Achieving Supported Scholars,-1.8454881006311756,1.5431598647086127
+STU_0046,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.234045760855181,-0.717663282143822
+STU_0061,Math,13,0,Persona 2: Steady Moderate Performers,-0.5695918931159994,-1.3703391093538304
+STU_0289,Math,19,2,Persona 1: High-Achieving Supported Scholars,-1.6165080725811902,0.40611067213635815
+STU_0248,Math,9,0,Persona 2: Steady Moderate Performers,-0.4789374990745616,-1.7028870933895133
+STU_0330,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.3813743565184111,1.7360812285484872
+STU_0275,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.8548596857446396,1.1419434472904455
+STU_0318,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.3156865620519822,-0.15808443526927746
+STU_0351,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.948250729980231,-0.05162938172271346
+STU_0263,Math,13,2,Persona 1: High-Achieving Supported Scholars,-0.7074136694234179,0.9819012876499402
+STU_0019,Math,15,0,Persona 2: Steady Moderate Performers,-0.5013047135017831,-1.024396813313063
+STU_0259,Math,15,0,Persona 2: Steady Moderate Performers,-1.0528483770595534,-0.2607910204079621
+STU_0096,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.2230368677547299,0.1379673383513577
+STU_0324,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,0.4124736292723151,2.513915175483459
+STU_0063,Math,8,0,Persona 2: Steady Moderate Performers,-0.24293062840598945,-0.9985836109655267
+STU_0264,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7650377833563062,1.895221288143441
+STU_0037,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.6925802606713025,0.210487767735785
+STU_0229,Math,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.3771093495581779,-3.856923491899082
+STU_0392,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.9775181692702426,-2.0638090833506957
+STU_0299,Math,18,3,Persona 3: Social & Lifestyle-Distracted Learners,0.8474120752964563,3.3536050441315854
+STU_0008,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.8557908521645983,-0.513433585870997
+STU_0014,Math,0,0,Persona 2: Steady Moderate Performers,1.3547020570082917,-2.3751001976790387
+STU_0168,Math,12,0,Persona 2: Steady Moderate Performers,0.8164920147682079,0.0626673489313296
+STU_0053,Math,11,2,Persona 1: High-Achieving Supported Scholars,-0.07049986807951136,1.1824809163159127
+STU_0251,Math,0,2,Persona 1: High-Achieving Supported Scholars,-0.4242747602592234,-0.16514814842555134
+STU_0028,Math,0,2,Persona 1: High-Achieving Supported Scholars,-1.001662912350102,0.29750055836059475
+STU_0357,Math,0,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7505538763464974,1.3928570460267653
+STU_0052,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.9009368823267282,-1.5538880578055774
+STU_0336,Math,12,0,Persona 2: Steady Moderate Performers,1.0947097595283044,-1.6010863847280827
+STU_0034,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.9187825197692683,0.9459743715338823
+STU_0272,Math,0,2,Persona 1: High-Achieving Supported Scholars,-1.433678573536205,-0.46166665918175087
+STU_0343,Math,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.866460187844329,-1.0378292472613062
+STU_0033,Math,11,2,Persona 1: High-Achieving Supported Scholars,-2.2179820878537497,0.7233030366969154
+STU_0090,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8726198418233349,-0.4639188167789619
+STU_0366,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.2568985380079845,-2.455562605111441
+STU_0016,Math,11,0,Persona 2: Steady Moderate Performers,-0.2693257307001481,-2.0262403336488624
+STU_0023,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.2694067117428978,-2.427217659497777
+STU_0017,Math,11,0,Persona 2: Steady Moderate Performers,-0.7946607019281074,-1.7281774909459198
+STU_0331,Math,0,2,Persona 1: High-Achieving Supported Scholars,-0.07623371123005798,0.45557320242555255
+STU_0280,Math,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.9758922185889727,-0.8041429565853426
+STU_0418,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,5.098204787383012,-1.8417821973767246
+STU_0339,Math,14,3,Persona 3: Social & Lifestyle-Distracted Learners,2.9397944090624493,0.35328785859187956
+STU_0006,Math,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.4628166179225896,-0.2398491497250892
+STU_0434,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.1803172510644697,-1.9456415795663227
+STU_0156,Math,12,2,Persona 1: High-Achieving Supported Scholars,-1.9261826345820174,0.5541100130715128
+STU_0249,Math,8,0,Persona 2: Steady Moderate Performers,-0.39224505562042133,-0.44342589727950427
+STU_0360,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2720898124005557,-0.2632280065432644
+STU_0177,Math,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.8619383055688576,-1.4749885826804796
+STU_0295,Math,15,0,Persona 2: Steady Moderate Performers,-0.644842417012546,-0.735596016164743
+STU_0317,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,2.4811001031563222,1.968335106470153
+STU_0361,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.3928035479204293,-2.464279695059097
+STU_0250,Math,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.9552715131446545,-0.3253207968614375
+STU_0338,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.1975066360546824,-1.1381611346489113
+STU_0364,Math,10,0,Persona 2: Steady Moderate Performers,0.8554812616985287,-0.25254710864174307
+STU_0359,Math,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.620451054747058,-1.816728665898816
+STU_0315,Math,12,0,Persona 2: Steady Moderate Performers,-0.08553917567204551,-0.6581269356178491
+STU_0307,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.5781471912040854,0.5419975903114266
+STU_0077,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.684373847207248,0.19143747846820008
+STU_0062,Math,0,0,Persona 2: Steady Moderate Performers,0.7551808608062333,-1.2097551825646402
+STU_0084,Math,14,2,Persona 1: High-Achieving Supported Scholars,-2.184440136665677,0.8643768712153143
+STU_0321,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.152058892822191,0.736508302057924
+STU_0302,Math,16,0,Persona 2: Steady Moderate Performers,-0.8423825496821405,-2.464052553030958
+STU_0391,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.516952115013603,1.614080848232137
+STU_0058,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.344220067246887,-2.218875984120911
+STU_0098,Math,9,2,Persona 1: High-Achieving Supported Scholars,-0.374395139893854,0.3783868859003411
+STU_0388,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7291427589593886,2.407457904975091
+STU_0065,Math,11,0,Persona 2: Steady Moderate Performers,0.6669233173431672,-0.012668091279080763
+STU_0373,Math,6,3,Persona 3: Social & Lifestyle-Distracted Learners,0.746266377333978,0.7578071403872104
+STU_0297,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.6729518945513748,1.5204219245172361
+STU_0376,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.3313785975134873,0.5226545133921692
+STU_0323,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,0.33839422897864696,1.3548001510238425
+STU_0320,Math,12,2,Persona 1: High-Achieving Supported Scholars,-0.8757431840138264,0.29497951147036533
+STU_0139,Math,17,2,Persona 1: High-Achieving Supported Scholars,-0.767682577709515,0.8961019936118668
+STU_0173,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7557455666670971,2.0192063221311765
+STU_0071,Math,12,0,Persona 2: Steady Moderate Performers,-0.6401186084529773,-0.13641228089091342
+STU_0375,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.6194465334943459,1.30740631274389
+STU_0303,Math,11,0,Persona 2: Steady Moderate Performers,0.2146762553943863,-1.2169065539315327
+STU_0340,Math,15,0,Persona 2: Steady Moderate Performers,-0.5736561510818692,-1.0901297680817787
+STU_0119,Math,9,2,Persona 1: High-Achieving Supported Scholars,-0.12555597898357915,0.48794316224119105
+STU_0350,Math,10,0,Persona 2: Steady Moderate Performers,1.129066595446991,-0.4770528791258777
+STU_0068,Math,13,0,Persona 2: Steady Moderate Performers,-0.9122172339990605,-0.19605242154267571
+STU_0125,Math,9,0,Persona 2: Steady Moderate Performers,-0.1876228079011655,-2.1655780871066104
+STU_0363,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,3.269471619513013,0.8371321482077428
+STU_0296,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2736718859020395,1.3132431892232437
+STU_0310,Math,14,0,Persona 2: Steady Moderate Performers,-0.906491241644811,-0.3652877320990296
+STU_0171,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.831173077476593,-0.05965119843189129
+STU_0377,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.251259870326224,1.585623828954485
+STU_0300,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,2.204880681940778,2.025138088006617
+STU_0157,Math,18,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7565588251139171,2.6717853876151536
+STU_0101,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.4481609110523412,0.9021859494487636
+STU_0080,Math,16,3,Persona 3: Social & Lifestyle-Distracted Learners,0.22558215365763978,2.229774703886835
+STU_0067,Math,10,0,Persona 2: Steady Moderate Performers,0.006045215410986693,0.05333985151129205
+STU_0126,Math,10,0,Persona 2: Steady Moderate Performers,0.855920385555406,-1.2688337587029281
+STU_0105,Math,6,0,Persona 2: Steady Moderate Performers,0.5816302158544779,-0.8276565524515361
+STU_0045,Math,11,0,Persona 2: Steady Moderate Performers,-0.7910161134606665,-0.509771670240525
+STU_0149,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7713399692729965,2.0973640258845427
+STU_0051,Math,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.115414005903237,-1.606626829673491
+STU_0083,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.6331430896007018,0.5553970823917903
+STU_0055,Math,10,0,Persona 2: Steady Moderate Performers,1.0844612897485144,-1.3895963012139974
+STU_0109,Math,7,2,Persona 1: High-Achieving Supported Scholars,-1.5524500043142133,0.09935921678621577
+STU_0235,Math,8,2,Persona 1: High-Achieving Supported Scholars,-1.018983777373012,0.22280786315835155
+STU_0390,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,2.055136457350792,3.8419792639064156
+STU_0050,Math,14,0,Persona 2: Steady Moderate Performers,-0.7833186508057024,-0.6696549218410813
+STU_0407,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,2.2894985575774256,0.13930837394887796
+STU_0116,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.058114800317995,1.0025613607296835
+STU_0172,Math,15,2,Persona 1: High-Achieving Supported Scholars,-0.29102177306468624,0.4389475894047764
+STU_0154,Math,4,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.987562385247118,1.46528383400749
+STU_0424,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8145456157516118,1.0835577222022383
+STU_0136,Math,8,0,Persona 2: Steady Moderate Performers,0.839937900158131,0.15231803498824048
+STU_0131,Math,10,0,Persona 2: Steady Moderate Performers,-0.9524037326979963,-1.04278365627205
+STU_0104,Math,6,0,Persona 2: Steady Moderate Performers,0.8441004594513432,-1.078556211793169
+STU_0124,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.067722429004315,-2.799909557074293
+STU_0069,Math,17,2,Persona 1: High-Achieving Supported Scholars,-2.035609467257807,-0.6322329052932769
+STU_0404,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,2.499549079795466,1.4041853148148178
+STU_0088,Math,14,2,Persona 1: High-Achieving Supported Scholars,-2.5401624239620375,0.8376008190841537
+STU_0181,Math,7,0,Persona 2: Steady Moderate Performers,0.487956767166824,-1.2366013662969386
+STU_0143,Math,15,2,Persona 1: High-Achieving Supported Scholars,-0.08307647343095892,0.6396138381047138
+STU_0386,Math,12,0,Persona 2: Steady Moderate Performers,-0.27805677520578126,0.06264962353613841
+STU_0419,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,2.655839909324627,0.47175373817610944
+STU_0117,Math,12,0,Persona 2: Steady Moderate Performers,-0.3992528026362142,-1.0305373539002405
+STU_0175,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.9656204401576577,1.1950465398123935
+STU_0353,Math,11,0,Persona 2: Steady Moderate Performers,-0.9643402418141935,-1.1885861698536289
+STU_0379,Math,9,2,Persona 1: High-Achieving Supported Scholars,0.21461095575797765,2.1378253491697667
+STU_0325,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,0.13243949524842785,2.417727179655208
+STU_0335,Math,6,0,Persona 2: Steady Moderate Performers,0.272854001461972,-2.105943385994121
+STU_0313,Math,10,0,Persona 2: Steady Moderate Performers,-0.2660695347401646,0.11133053113636864
+STU_0385,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,2.3259276035997236,1.2771184252646397
+STU_0060,Math,12,0,Persona 2: Steady Moderate Performers,-0.08149127352746623,-1.210647323646224
+STU_0103,Math,11,0,Persona 2: Steady Moderate Performers,-1.0926199406123671,-1.9711438974397983
+STU_0406,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.4877177805172592,-0.08649700317690187
+STU_0387,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5217382406945119,2.0543934132040316
+STU_0358,Math,12,2,Persona 1: High-Achieving Supported Scholars,-0.4311105043777527,1.8784108465845735
+STU_0347,Math,0,2,Persona 1: High-Achieving Supported Scholars,0.46627066639069437,0.30086153891217127
+STU_0326,Math,12,2,Persona 1: High-Achieving Supported Scholars,-1.2725679645558847,1.0386048979547393
+STU_0189,Math,0,0,Persona 2: Steady Moderate Performers,0.3231651996201308,-1.9689224001069856
+STU_0306,Math,18,0,Persona 2: Steady Moderate Performers,-0.7081894442735963,-1.0054845558465222
+STU_0368,Math,13,0,Persona 2: Steady Moderate Performers,-0.9900480474406008,-0.5471760698366153
+STU_0441,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,5.824982551481598,0.972733064465375
+STU_0398,Math,5,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.8095803921143275,-0.022738466383455707
+STU_0301,Math,15,0,Persona 2: Steady Moderate Performers,0.9901228282350406,-0.9185018005053973
+STU_0408,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,2.311251669278635,0.506659982585109
+STU_0316,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.21562064938353126,0.5427646104285986
+STU_0401,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,3.2142114800264077,-0.13032793251018726
+STU_0294,Math,8,0,Persona 2: Steady Moderate Performers,0.5109452470150782,-1.4174089961795386
+STU_0352,Math,12,0,Persona 2: Steady Moderate Performers,1.018285861968725,-0.6091077787440452
+STU_0384,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.4866565093193784,-2.0005244341546478
+STU_0174,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.9696654358748178,0.12392071616860939
+STU_0438,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.6786215499049713,0.2685207342918127
+STU_0400,Math,14,0,Persona 2: Steady Moderate Performers,0.0019479449644160091,-0.7168849536691023
+STU_0170,Math,0,0,Persona 2: Steady Moderate Performers,-1.0666402178369105,-2.1729073424275485
+STU_0210,Math,18,2,Persona 1: High-Achieving Supported Scholars,-1.0455005665770334,1.6196101572574018
+STU_0411,Math,8,2,Persona 1: High-Achieving Supported Scholars,-1.3907650372346685,0.0806235927548151
+STU_0394,Math,12,0,Persona 2: Steady Moderate Performers,-1.7097725516676718,-0.746365858142552
+STU_0147,Math,9,2,Persona 1: High-Achieving Supported Scholars,-1.2853056792154258,-0.10318919403111312
+STU_0196,Math,0,0,Persona 2: Steady Moderate Performers,-0.1557296785153384,-1.6913312624960943
+STU_0396,Math,17,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0489443439920463,2.9828248730528757
+STU_0369,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7197803801513218,0.5807851753453476
+STU_0182,Math,11,2,Persona 1: High-Achieving Supported Scholars,-0.2835132772534266,1.9443942278391864
+STU_0409,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.42317513978688936,1.0823313699851296
+STU_0178,Math,0,0,Persona 2: Steady Moderate Performers,1.332502156942624,-1.4576514630925987
+STU_0236,Math,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.6925109693887643,1.1492090311344805
+STU_0199,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.5624561136647642,0.6237070056239106
+STU_0218,Math,11,0,Persona 2: Steady Moderate Performers,-0.31576582379263785,-2.0057686285568113
+STU_0349,Math,14,0,Persona 2: Steady Moderate Performers,-0.19725541657450832,-0.9746977216978338
+STU_0138,Math,10,2,Persona 1: High-Achieving Supported Scholars,-1.051269274555795,-0.05619186329379786
+STU_0169,Math,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7963895052864799,0.21731216397799977
+STU_0176,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5620436424279173,0.7447086360006605
+STU_0414,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,0.8767049606889872,2.3949625070837977
+STU_0211,Math,8,2,Persona 1: High-Achieving Supported Scholars,-0.17607506083784774,1.0249350281535448
+STU_0426,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.40559844598678374,0.8520371126689703
+STU_0382,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,2.2701959396311864,1.357754406765997
+STU_0381,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,2.8389770416361557,1.1974057594249126
+STU_0183,Math,12,0,Persona 2: Steady Moderate Performers,-1.420862357252133,-2.2569825796193634
+STU_0186,Math,10,0,Persona 2: Steady Moderate Performers,0.10387929752835183,-1.7830235006690875
+STU_0132,Math,11,0,Persona 2: Steady Moderate Performers,0.2444626802371506,-0.24929125717010875
+STU_0362,Math,11,0,Persona 2: Steady Moderate Performers,0.0602547202208893,-1.7486737575737314
+STU_0194,Math,19,0,Persona 2: Steady Moderate Performers,-1.3609720598298225,-0.2672124705148103
+STU_0128,Math,12,0,Persona 2: Steady Moderate Performers,-0.6575801316720872,-1.8773901081505955
+STU_0402,Math,14,0,Persona 2: Steady Moderate Performers,-0.029740123226849397,-0.5367326969921675
+STU_0417,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.7629722189650803,1.3723478630902985
+STU_0410,Math,11,2,Persona 1: High-Achieving Supported Scholars,-0.0976582021831366,0.7371309285426683
+STU_0153,Math,15,2,Persona 1: High-Achieving Supported Scholars,-2.052905798225599,0.6445259867436028
+STU_0219,Math,13,0,Persona 2: Steady Moderate Performers,0.06526195974476554,-1.4974305604397684
+STU_0115,Math,18,0,Persona 2: Steady Moderate Performers,-2.2746162969698025,-0.8237879672228443
+STU_0397,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.7079497552880647,-0.46113999415529155
+STU_0372,Math,11,2,Persona 1: High-Achieving Supported Scholars,-0.0019493573955544745,0.5741955485721824
+STU_0237,Math,0,3,Persona 3: Social & Lifestyle-Distracted Learners,0.8752733415258467,1.3977869200608453
+STU_0225,Math,8,2,Persona 1: High-Achieving Supported Scholars,0.02598318445040269,1.220584754138273
+STU_0209,Math,14,2,Persona 1: High-Achieving Supported Scholars,-2.416989833122929,0.5332336293421021
+STU_0428,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.0112820813446857,1.7152276498446142
+STU_0216,Math,11,2,Persona 1: High-Achieving Supported Scholars,-0.9951535990815866,1.505878489678276
+STU_0389,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.878453997228658,1.0334825413825612
+STU_0151,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.8599667937037043,0.05501852996222442
+STU_0142,Math,18,2,Persona 1: High-Achieving Supported Scholars,-2.2558554798044343,-0.2122016312536796
+STU_0435,Math,13,2,Persona 1: High-Achieving Supported Scholars,-0.07346598364914715,0.4300427640996986
+STU_0200,Math,12,2,Persona 1: High-Achieving Supported Scholars,-0.5525482760407375,-0.13761167844403044
+STU_0439,Math,18,2,Persona 1: High-Achieving Supported Scholars,-1.2871150359162735,-0.1615683319431309
+STU_0437,Math,8,2,Persona 1: High-Achieving Supported Scholars,0.7774899629054789,1.6286265452970252
+STU_0430,Math,12,2,Persona 1: High-Achieving Supported Scholars,-0.4048381443325918,-0.09674944875461981
+STU_0241,Math,10,0,Persona 2: Steady Moderate Performers,1.4651218984914895,-1.4866302354281853
+STU_0242,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.0897432607312676,-1.679126928746231
+STU_0232,Math,13,0,Persona 2: Steady Moderate Performers,-0.8048723572363848,-1.4100019414901237
+STU_0432,Math,11,0,Persona 2: Steady Moderate Performers,0.6218231216692304,-1.455641183222565
+STU_0243,Math,11,0,Persona 2: Steady Moderate Performers,0.1807827261703686,-0.33212987842838443
+STU_0230,Math,13,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.22848910072841527,-2.5324272212633985
+STU_0227,Math,11,0,Persona 2: Steady Moderate Performers,-0.0627180682919787,-0.14893534937403374
+STU_0192,Math,0,0,Persona 2: Steady Moderate Performers,0.7773139049174129,-1.9124514908928922
+STU_0208,Math,9,2,Persona 1: High-Achieving Supported Scholars,-1.0994116057262586,0.7390519842238013
+STU_0107,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5926113030515369,1.943990332852613
+STU_0212,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.42812704457473333,2.3829099660000965
+STU_0120,Math,13,2,Persona 1: High-Achieving Supported Scholars,-0.919211433682368,1.1385746075122685
+STU_0133,Math,9,0,Persona 2: Steady Moderate Performers,-0.5762656013805619,-1.0975628175285066
+STU_0114,Math,11,0,Persona 2: Steady Moderate Performers,-0.47845639501131465,-0.6514300783864182
+STU_0141,Math,15,0,Persona 2: Steady Moderate Performers,-0.2574518441650764,-0.013382355522277482
+STU_0165,Math,15,0,Persona 2: Steady Moderate Performers,0.18025183564139766,-1.0017487618506509
+STU_0413,Math,11,2,Persona 1: High-Achieving Supported Scholars,-1.0467955028334726,1.564801756370418
+STU_0374,Math,16,3,Persona 3: Social & Lifestyle-Distracted Learners,1.812120973282591,2.4560503855937488
+STU_0355,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,3.8885989299506214,1.921963298883987
+STU_0158,Math,9,2,Persona 1: High-Achieving Supported Scholars,-0.6006575947305002,1.7080663155260145
+STU_0160,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.7825751041190412,1.4224288283173492
+STU_0421,Math,8,3,Persona 3: Social & Lifestyle-Distracted Learners,0.9948456325028359,0.32863602749930615
+STU_0106,Math,14,2,Persona 1: High-Achieving Supported Scholars,-1.6372844311808845,0.2617342827621328
+STU_0206,Math,0,0,Persona 2: Steady Moderate Performers,0.05462011787624597,-0.4427392860364426
+STU_0221,Math,0,0,Persona 2: Steady Moderate Performers,0.19999260878102196,-1.6645552103649337
+STU_0179,Math,0,0,Persona 2: Steady Moderate Performers,-0.23385783979909383,-1.490707300727108
+STU_0150,Math,15,2,Persona 1: High-Achieving Supported Scholars,-0.4078471642351461,2.00071978942073
+STU_0226,Math,13,0,Persona 2: Steady Moderate Performers,-0.1361056483325861,-0.7776869826705429
+STU_0145,Math,0,0,Persona 2: Steady Moderate Performers,0.944352458540881,-0.5564201696788313
+STU_0222,Math,17,2,Persona 1: High-Achieving Supported Scholars,-2.283565842348756,0.38385618259946336
+STU_0102,Math,10,0,Persona 2: Steady Moderate Performers,0.425272530370829,0.31952745044535985
+STU_0233,Math,11,0,Persona 2: Steady Moderate Performers,0.7113589276542414,-1.0929260017793754
+STU_0415,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.7445500360893802,0.5717296371276177
+STU_0425,Math,15,2,Persona 1: High-Achieving Supported Scholars,-0.7372789412350763,1.4472794083141356
+STU_0118,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.5437162653590043,-2.203822765232149
+STU_0198,Math,10,0,Persona 2: Steady Moderate Performers,-0.777683940807333,-0.2806976337779325
+STU_0202,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.2127289511626926,0.5872870343263061
+STU_0395,Math,16,2,Persona 1: High-Achieving Supported Scholars,-1.9090320065376076,0.92509696471844
+STU_0412,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,0.18786389876538603,1.5868127640054617
+STU_0152,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.399291128199466,1.1290208716268295
+STU_0649,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,3.9716167434543452,2.2844565664885
+STU_0666,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.6918539750210293,-1.6389896174722096
+STU_0637,Math,13,3,Persona 3: Social & Lifestyle-Distracted Learners,0.17938556815228252,1.1662163982437834
+STU_0661,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.8040259878855802,-0.503510314909394
+STU_0665,Math,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.8978208833211943,-1.0294218935910162
+STU_0626,Math,11,2,Persona 1: High-Achieving Supported Scholars,-0.024149257461222064,1.491644283158622
+STU_0570,Math,9,2,Persona 1: High-Achieving Supported Scholars,-0.7559619157233234,0.05065374765022551
+STU_0521,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.3367881464227283,1.394383432261102
+STU_0538,Math,11,0,Persona 2: Steady Moderate Performers,-0.5843777614910105,-0.2648330882280804
+STU_0659,Math,10,0,Persona 2: Steady Moderate Performers,0.2804338768130284,-1.953952605355141
+STU_0575,Math,16,0,Persona 2: Steady Moderate Performers,-1.4513919140097968,-2.036004015826065
+STU_0553,Math,13,0,Persona 2: Steady Moderate Performers,0.2538720121836217,0.5673657870255197
+STU_0653,Math,12,0,Persona 2: Steady Moderate Performers,1.3606807109640588,-1.4463992827504615
+STU_0571,Math,10,2,Persona 1: High-Achieving Supported Scholars,-0.6491737501214324,0.1648649100034986
+STU_0541,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.719316555040418,1.3739983472030157
+STU_0509,Math,12,0,Persona 2: Steady Moderate Performers,-0.5606911532229641,-1.466427733950417
+STU_0647,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.320918177863134,0.33016396900501144
+STU_0664,Math,13,2,Persona 1: High-Achieving Supported Scholars,-1.5824984570086302,1.3717947955826095
+STU_0507,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.3224051695727468,-3.171462623529333
+STU_0568,Math,10,0,Persona 2: Steady Moderate Performers,-0.17021201603147518,-0.3274786538655801
+STU_0550,Math,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.19644230070965044,2.2036018696194444
+STU_0588,Math,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.03990596337052563,-1.4919291034111393
+STU_0654,Math,12,0,Persona 2: Steady Moderate Performers,1.0182040440021056,-0.5479863999707697
+STU_0529,Math,11,0,Persona 2: Steady Moderate Performers,-0.9384957532810849,-0.8876290837346739
+STU_0508,Math,5,0,Persona 2: Steady Moderate Performers,1.9981910232834288,-0.5329409712226988
+STU_0557,Math,19,2,Persona 1: High-Achieving Supported Scholars,-2.435297523936587,1.5665080878214854
+STU_0545,Math,10,0,Persona 2: Steady Moderate Performers,-0.48299702268812506,-2.0576712717924464
+STU_0590,Math,15,2,Persona 1: High-Achieving Supported Scholars,-0.8002760851074604,-0.472951693600401
+STU_0558,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.6686044578840387,2.407949937070606
+STU_0569,Math,15,2,Persona 1: High-Achieving Supported Scholars,-1.1979235201221146,0.4092772938576037
+STU_0516,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2420785204111053,0.3680189669718669
+STU_0657,Math,14,2,Persona 1: High-Achieving Supported Scholars,-0.39721760278302076,2.1907946363148154
+STU_0648,Math,7,0,Persona 2: Steady Moderate Performers,1.0085698556987155,-1.1194140250293385
+STU_0635,Math,10,0,Persona 2: Steady Moderate Performers,-0.8499685224329314,-0.561183014804836
+STU_0667,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.9760198395988795,-2.686967738646106
+STU_0651,Math,5,3,Persona 3: Social & Lifestyle-Distracted Learners,2.7756327990841143,1.1347325407872777
+STU_0547,Math,10,0,Persona 2: Steady Moderate Performers,-0.25234896957937375,-0.5787604764808754
+STU_0551,Math,6,2,Persona 1: High-Achieving Supported Scholars,0.21894507357587326,1.44457974404567
+STU_0581,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.2642873519523854,-1.4982076519521244
+STU_0578,Math,8,0,Persona 2: Steady Moderate Performers,-0.26329574107764353,-1.0141500035592583
+STU_0562,Math,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.590662338262859,-3.455333546643573
+STU_0673,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,3.977530651043659,0.6731702781249631
+STU_0642,Math,16,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8387019335147914,1.1889732115885925
+STU_0674,Math,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.730080994433657,-2.0198514328660644
+STU_0655,Math,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.9894332123785701,0.3801857751121213
+STU_0671,Math,9,3,Persona 3: Social & Lifestyle-Distracted Learners,2.0332638847731856,-0.8353547801662625
+STU_0185,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.2550852236237455,1.2550456788033542
+STU_0123,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.31576582379263785,-2.0057686285568113
+STU_0039,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.6641678701786505,-1.2319037742506387
+STU_0025,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-2.13756091971631,-0.17238148393792252
+STU_0072,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.2953883053348159,0.07223438358264167
+STU_0346,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.3610951954040382,0.7121588290249014
+STU_0341,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.6932539804057503,-0.724476370028489
+STU_0121,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.4872008893320816,1.314522013003185
+STU_0281,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.8303667788252878,-0.4705658461618459
+STU_0262,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-2.1503037274838124,0.09273065021045325
+STU_0032,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.4788391417311124,1.3990383182735253
+STU_0020,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.4028637676044584,-1.7110436014709813
+STU_0291,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.6189532945297521,1.5230997828379658
+STU_0269,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.2394600441167283,0.789059156400095
+STU_0254,Portuguese,15,0,Persona 2: Steady Moderate Performers,-1.7842938605272263,-1.096409553585128
+STU_0085,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.0117440898051389,1.918011853217024
+STU_0087,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.6266161293937458,1.5729285148423022
+STU_0074,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.7094871948398633,-0.07987247703804604
+STU_0371,Portuguese,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.4990853937663515,-0.18111969952731588
+STU_0345,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.26169356768159274,1.168608317851881
+STU_0271,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-2.2607335105554185,0.13198570580412927
+STU_0273,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.6485885085694119,0.7815100269716596
+STU_0344,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.3073916704055006,0.14118429625925044
+STU_0342,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2485667402830478,0.2644310142362955
+STU_0005,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-1.6845856878647614,-0.31036792932510526
+STU_0066,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.10534478801770132,-0.5426323653939172
+STU_0257,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.21868943108739397,-0.7495606742020126
+STU_0266,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0189063026819885,1.2747114702144924
+STU_0333,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.5431291505501694,0.5976972401857312
+STU_0332,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,2.4028414182027293,3.893328839634362
+STU_0274,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.19697301165461725,2.135038247007898
+STU_0277,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.500112608169803,0.7419648676775593
+STU_0252,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.073204054942765,0.41420716789168366
+STU_0288,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.5813441789483909,-0.23968193558784553
+STU_0314,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.6427543636996972,-0.39016389671760754
+STU_0022,Portuguese,11,0,Persona 2: Steady Moderate Performers,-1.0875128326533021,-0.8842189801115773
+STU_0290,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-2.061267545826568,0.5600096814732626
+STU_0293,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-2.068530977732616,1.110512509146862
+STU_0007,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-2.0863808934591836,0.2886997259670164
+STU_0004,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.8723041011135267,-1.2340555590852391
+STU_0094,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.09125704806248258,-0.45791336010790384
+STU_0292,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5466559720573827,2.257960008036359
+STU_0278,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.9969106810530235,1.1465983333028689
+STU_0258,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.9001200599473497,-1.5443647041599917
+STU_0093,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.9636761698836931,-0.46290031844269774
+STU_0038,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.608972723526093,0.29525449949202215
+STU_0089,Portuguese,13,3,Persona 3: Social & Lifestyle-Distracted Learners,0.44539413545535067,1.4191238537741946
+STU_0322,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.9127916454269593,0.5204645221791621
+STU_0268,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.4426078896370726,0.7163216829418094
+STU_0031,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.3971362189321295,1.2597005648157773
+STU_0095,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.2727717341486268,-0.1057660882596927
+STU_0041,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.684373847207248,0.19143747846820008
+STU_0282,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,2.0721811718512906,1.8247222657925768
+STU_0029,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,0.15021958402278182,2.0824203504408967
+STU_0036,Portuguese,13,3,Persona 3: Social & Lifestyle-Distracted Learners,1.842299579633595,2.0637618665886066
+STU_0048,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.3499022329745023,-1.2341224075519501
+STU_0013,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.073204054942765,0.41420716789168366
+STU_0279,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-2.1566241778318536,1.174686016290067
+STU_0284,Portuguese,14,0,Persona 2: Steady Moderate Performers,-1.1168410380363956,-1.6138797085586816
+STU_0078,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.6323875222988162,0.24160404064318436
+STU_0047,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-0.5657613848733876,2.274930091059366
+STU_0056,Portuguese,16,3,Persona 3: Social & Lifestyle-Distracted Learners,3.563232224834563,1.0558098288801503
+STU_0091,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.4789882304239814,-1.6057654874081648
+STU_0082,Portuguese,13,3,Persona 3: Social & Lifestyle-Distracted Learners,-0.07396836483350101,1.8357934138380245
+STU_0042,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.37181859286281194,1.8077480177817773
+STU_0099,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.457667730408153,1.0036900631373022
+STU_0256,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0322359417679328,3.2846435832217784
+STU_0070,Portuguese,10,0,Persona 2: Steady Moderate Performers,-1.056443238469348,-0.9283643543638315
+STU_0009,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.03867767759139718,-0.5473295383372916
+STU_0010,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.7608024452029635,-0.14214201611612395
+STU_0312,Portuguese,11,0,Persona 2: Steady Moderate Performers,-1.7481362539870011,-1.307871228884666
+STU_0267,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-1.8554303994002568,-0.19104331491856635
+STU_0003,Portuguese,11,0,Persona 2: Steady Moderate Performers,1.5814686868004773,-0.6751634480046417
+STU_0311,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.13555043165275152,-0.5242298654180827
+STU_0075,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.50992765186154,1.1364349211268854
+STU_0270,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.19173140676336864,1.2684316847111436
+STU_0265,Portuguese,11,0,Persona 2: Steady Moderate Performers,-1.5428935655544815,-1.1462041697532348
+STU_0064,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.9042584305298071,-0.46615546513730527
+STU_0365,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.8698547859445132,-3.0740430498210323
+STU_0076,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.6750613162861471,1.0461485878439023
+STU_0261,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.25191493883045796,-0.18814090040783224
+STU_0260,Portuguese,9,0,Persona 2: Steady Moderate Performers,-1.0171997213284183,-0.6130856580404712
+STU_0040,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.6308178545835001,-0.24436138313602873
+STU_0287,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.1668206934828696,-0.38752007978749214
+STU_0015,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.5601952203617868,-1.3322368986006075
+STU_0030,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.10153005345671526,2.1559774226597046
+STU_0092,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.018854879132976836,-0.42652470889527133
+STU_0026,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.0940177262597386,0.7243628444657599
+STU_0308,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.9123539169057615,-1.1384196076786444
+STU_0334,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0966113268059976,2.71521137022867
+STU_0073,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.7653802568967077,0.47047688213487693
+STU_0027,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,0.20343001394366644,1.678229793839582
+STU_0097,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.34247129187692477,-0.17615392904083185
+STU_0079,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.452258181498912,0.13196114426836925
+STU_0286,Portuguese,12,0,Persona 2: Steady Moderate Performers,-1.2626475596900875,-0.7826833603032332
+STU_0001,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.4329475402894376,-2.126911288169479
+STU_0298,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.9236699853086949,0.599597127698314
+STU_0059,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.12429443187032854,-1.0568889558267878
+STU_0086,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.7034717331137622,1.6485594982924092
+STU_0081,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.364028298492973,1.0101548232611333
+STU_0328,Portuguese,8,3,Persona 3: Social & Lifestyle-Distracted Learners,3.3267676867326257,3.9014853477158296
+STU_0329,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-2.442697638749336,1.1746437293591159
+STU_0276,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.3190080576483745,1.0590766030467909
+STU_0024,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.04875889127964872,0.22921655562661675
+STU_0255,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.587715360645852,0.9393950364731165
+STU_0011,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-1.5751336621864434,0.07535588855008703
+STU_0021,Portuguese,10,0,Persona 2: Steady Moderate Performers,-1.5857201460069628,-1.2969597223033575
+STU_0319,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.7356290312151865,0.17091804690592471
+STU_0253,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.9022766587469668,3.2214473041290344
+STU_0100,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.655393721015789,1.5699674229595788
+STU_0283,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.447151073539847,1.2188860615965904
+STU_0046,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.743029146027936,-0.22094631155644484
+STU_0061,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.1434389071908475,-1.3843037673910998
+STU_0289,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-1.526443402181238,0.35128922394895057
+STU_0248,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.6729748192913776,-1.7483987695520746
+STU_0330,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.0972723659016432,1.7267714565236407
+STU_0275,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.9830027016361118,1.301752905840245
+STU_0318,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.339856928126591,0.10205814763049079
+STU_0351,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.5220977440550791,-0.03766472368544384
+STU_0263,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.9014509896402337,0.9363896114873791
+STU_0019,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.4632263680102627,-1.129384823675455
+STU_0259,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.8727190362596492,-0.3704339167827772
+STU_0096,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.2230368677547299,0.1379673383513577
+STU_0324,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,0.0485693549132922,2.162749240258569
+STU_0063,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.513124639605846,-0.834119266403304
+STU_0264,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0872181194645945,1.7809235057562027
+STU_0037,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.6925802606713025,0.210487767735785
+STU_0229,Portuguese,11,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.6221023192601752,-3.4558847596492503
+STU_0299,Portuguese,15,3,Persona 3: Social & Lifestyle-Distracted Learners,1.1176060864963129,3.1891406995693625
+STU_0309,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.5562991994672613,0.215687264487074
+STU_0008,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.27076792181416,0.8275485884778954
+STU_0193,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.8166110560676927,-1.5358393898853393
+STU_0161,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.07267599143542196,-1.309373273900458
+STU_0014,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.33982031653420947,-1.511921684717787
+STU_0168,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.5565603902260488,-0.18816546194359232
+STU_0053,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.44466652909623144,1.2466121365281666
+STU_0305,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.6849113284075746,-1.8942012831336534
+STU_0049,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.6774069617307721,-0.8479062392722381
+STU_0251,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.3629998097502651,0.4880543438109161
+STU_0028,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.2486603185325205,1.2201554055216772
+STU_0357,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.9018934972554078,1.991238090075825
+STU_0043,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.5478814895009742,-1.94629229435698
+STU_0423,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,2.7629726232012337,1.3062195485371866
+STU_0184,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.8581397169925419,0.9796444521687518
+STU_0044,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.5719359822425455,-1.5713980189176178
+STU_0052,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.9415199010352623,-0.22221565548153144
+STU_0336,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.797730464917875,-2.0522916791528987
+STU_0034,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.6727588746440207,1.041652609871428
+STU_0002,Portuguese,9,0,Persona 2: Steady Moderate Performers,1.2981654209185047,-1.9753978430501729
+STU_0272,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-2.268430973210383,0.2918689574046855
+STU_0012,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5563055717196299,1.0439627616186875
+STU_0326,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.4204625395224255,1.5243691267630524
+STU_0343,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.5365754680482283,-0.34539467913645827
+STU_0033,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-2.398111428653654,0.8329459330717305
+STU_0090,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.104735507531671,-0.5233951509787926
+STU_0366,Portuguese,6,0,Persona 2: Steady Moderate Performers,1.7196859958320223,-0.5501145379121649
+STU_0016,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.35939040110010023,-1.971418885461455
+STU_0035,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.4212251818118804,-1.821955841770883
+STU_0023,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.715101066927477,-1.0908903711613074
+STU_0017,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.8708173929111479,-1.518201470221136
+STU_0018,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.4841405844944775,-0.06983917214363476
+STU_0331,Portuguese,8,2,Persona 1: High-Achieving Supported Scholars,-0.38086047516222044,1.295477285324688
+STU_0280,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.3171534544200214,0.2753656857520675
+STU_0418,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,4.575313422793346,-1.5002197993267237
+STU_0339,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,3.300053090662258,0.13400206584224933
+STU_0006,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.0091190971818949,0.45724030441218216
+STU_0434,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.2231092423787075,-0.16741876882988382
+STU_0156,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-2.0162473049819694,0.6089314612589203
+STU_0249,Portuguese,8,0,Persona 2: Steady Moderate Performers,-0.44423138052885325,-0.49359245945448865
+STU_0360,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.2669168920947063,-1.3018798587305365
+STU_0177,Portuguese,11,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.7718736351689053,-1.420167134493072
+STU_0295,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.2325974105043055,-0.9047152467393889
+STU_0317,Portuguese,1,3,Persona 3: Social & Lifestyle-Distracted Learners,3.3678388277389315,1.2649660520587012
+STU_0337,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.9649447192108886,-0.11509361223882633
+STU_0361,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.2672754493649208,-1.42865801462249
+STU_0356,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.8132205178362706,-0.32066591084901425
+STU_0285,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8259548923739268,-0.19821769254985055
+STU_0304,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.5585019670880997,-0.7037524030665591
+STU_0359,Portuguese,8,0,Persona 2: Steady Moderate Performers,1.9617122905781066,-0.7372200235614059
+STU_0370,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1645432603818004,-1.711037210992434
+STU_0307,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.3841098709872697,0.4964859141488656
+STU_0077,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-1.8645031880071523,0.3010803748430152
+STU_0062,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.41565985439314446,-0.49707635612834206
+STU_0084,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.454634147865533,1.028841215777537
+STU_0321,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8324934740498666,1.726618306331969
+STU_0302,Portuguese,18,0,Persona 2: Steady Moderate Performers,-1.0744982153904767,-2.4045762188311275
+STU_0391,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.516952115013603,1.614080848232137
+STU_0058,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.39529474172149026,-0.48150996353461045
+STU_0098,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.0187558121104305,0.6069824506748178
+STU_0388,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.4450407683426205,2.4167676769999376
+STU_0065,Portuguese,14,0,Persona 2: Steady Moderate Performers,0.3447429812348791,0.10162969110815755
+STU_0373,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,0.38600769573416954,0.9770929331368406
+STU_0297,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.4408362288430387,1.5798982587170667
+STU_0376,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.5115079383133916,0.6322974097669842
+STU_0323,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.08775875694650494,1.3687648090611122
+STU_0320,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.0177941793222103,0.29963439748278853
+STU_0139,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-0.767682577709515,0.8961019936118668
+STU_0173,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5915216453662022,1.7461362651558094
+STU_0071,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.1563362647780813,-0.06762617466623629
+STU_0375,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,0.193293547569194,1.3213709707811598
+STU_0303,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.16268993048595445,-1.2670731161065172
+STU_0340,Portuguese,16,0,Persona 2: Steady Moderate Performers,-0.6637208214818213,-1.0353083198943713
+STU_0119,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.47190668116647616,0.8623835275281976
+STU_0350,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.1810529203554228,-0.4268863169508933
+STU_0068,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.016189883815924,-0.2963855458926445
+STU_0125,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.4578168191010219,-2.0011137425443875
+STU_0363,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,3.013185587730068,1.1567510653073416
+STU_0296,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0657265862683118,1.1125769405233064
+STU_0310,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.7263619008449067,-0.4749306284738447
+STU_0171,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.713292448242818,0.19583649845545384
+STU_0377,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.0711305295263198,1.47598093257967
+STU_0300,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,2.2326966407746007,2.33544723308137
+STU_0157,Portuguese,16,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0926471406391172,2.712642177765291
+STU_0101,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.5382255814522934,0.9570073976361713
+STU_0080,Portuguese,15,3,Persona 3: Social & Lifestyle-Distracted Learners,0.3156468240575919,2.1749532556994273
+STU_0067,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.2260704502973494,0.11281618571112283
+STU_0126,Portuguese,15,0,Persona 2: Steady Moderate Performers,0.30162438373878164,-1.095059642115859
+STU_0105,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.02915701041746085,-0.36865657187720663
+STU_0045,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.9711454542605708,-0.40012877386570994
+STU_0149,Portuguese,8,3,Persona 3: Social & Lifestyle-Distracted Learners,1.4975003653139258,1.691376642472245
+STU_0051,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.01843707277182949,-0.38308223784892714
+STU_0083,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.9692314051259017,0.5145402922416524
+STU_0055,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.7102946287317943,-1.3254650810017434
+STU_0109,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-2.1587323310392694,0.22296677119830047
+STU_0235,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.5352014336981161,0.2915939693830287
+STU_0390,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,2.1971874526591764,3.8373243778939923
+STU_0050,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.6932539804057503,-0.724476370028489
+STU_0407,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.366447369516823,0.5199187111236406
+STU_0116,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.3041384454432428,0.9068831223921381
+STU_0172,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-0.29102177306468624,0.4389475894047764
+STU_0154,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2454326589427767,2.326837632706984
+STU_0424,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0335454229993932,1.4595131733645776
+STU_0136,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.4156077106125863,0.4515085570127705
+STU_0131,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.3265703937147162,-0.9786524360597962
+STU_0104,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.3417907825431507,-0.8546155330311156
+STU_0124,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.2240270309341859,-1.4994904077254954
+STU_0069,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.8174017809663827,-0.8468638120304838
+STU_0404,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,4.572355646852264,0.4407833058900223
+STU_0088,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-2.616319114945078,1.0475768398089378
+STU_0181,Portuguese,8,0,Persona 2: Steady Moderate Performers,-0.4369172172733854,-1.1412168931094364
+STU_0143,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-0.4711511138645905,0.5485904857795915
+STU_0386,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.23997842971426098,-0.042338386826253474
+STU_0419,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.163792619074132,0.28039726150101846
+STU_0117,Portuguese,16,0,Persona 2: Steady Moderate Performers,-1.019443108778182,-1.062084372025532
+STU_0175,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.1493953737167761,0.7342377082126875
+STU_0353,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.2484422324309612,-1.1792763978287826
+STU_0379,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.5095520002008539,2.005945206694507
+STU_0325,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.009611500059956136,2.4223820656676303
+STU_0335,Portuguese,9,0,Persona 2: Steady Moderate Performers,-0.41323060900533926,-2.342811538831773
+STU_0313,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.706130500082228,-0.02985938336373801
+STU_0385,Portuguese,16,3,Persona 3: Social & Lifestyle-Distracted Learners,1.9517609425830036,1.3412496454768936
+STU_0060,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.3172525319950167,-1.721622717420914
+STU_0054,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.8368585398710008,-0.22092314662198115
+STU_0215,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.11248731069867401,0.003578236056076235
+STU_0220,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.3170603833865895,-1.5113706569412781
+STU_0205,Portuguese,7,2,Persona 1: High-Achieving Supported Scholars,-0.16609702671618587,-0.7048096011189801
+STU_0403,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.9015104178305013,-0.29958923782385366
+STU_0378,Portuguese,9,2,Persona 1: High-Achieving Supported Scholars,-1.1240091046433385,0.7972402260173229
+STU_0144,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.5462647882085199,-0.4798756181866922
+STU_0166,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.2750517230543976,-1.857005023092509
+STU_0057,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.8218508323280291,-0.7119399639562547
+STU_0103,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.2727492814122714,-1.8615010010649833
+STU_0112,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.8186516583878509,-0.4416464775547069
+STU_0406,Portuguese,8,3,Persona 3: Social & Lifestyle-Distracted Learners,2.6601996519954305,1.0949694777722345
+STU_0162,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.10831073028864954,-1.4578608396099082
+STU_0113,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.2277193797533209,-1.2489025837971974
+STU_0164,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.6778659826030857,-0.04527230745679324
+STU_0387,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,0.09558525476936017,2.0683580712413008
+STU_0358,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.4830968292861846,1.828244284409589
+STU_0347,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-0.7027472524290763,1.2987662293357303
+STU_0327,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.4387893259388775,1.303402366866931
+STU_0158,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.101856964929365,1.3487851360645755
+STU_0348,Portuguese,15,0,Persona 2: Steady Moderate Performers,-1.031746792688807,-1.8132588879383411
+STU_0148,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.3434503307356579,0.7756636706374513
+STU_0122,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.29534997977156396,-2.087323841944428
+STU_0189,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.4076145502371836,-1.1150536591705806
+STU_0306,Portuguese,16,0,Persona 2: Steady Moderate Performers,-0.5020669410194762,-1.0900441711338453
+STU_0127,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.38983517114192673,-1.4711071814986
+STU_0368,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.0420343723490326,-0.5973426320115997
+STU_0441,Portuguese,5,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,5.991203912864591,0.7079355955531834
+STU_0398,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.1636343244750994,0.592931172603583
+STU_0301,Portuguese,11,0,Persona 2: Steady Moderate Performers,1.3503815098348493,-1.1377875932550274
+STU_0408,Portuguese,7,3,Persona 3: Social & Lifestyle-Distracted Learners,2.0863702747226482,0.9940671811476397
+STU_0316,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,0.25528439029770317,0.1510356502036134
+STU_0401,Portuguese,6,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.9172321854159784,-0.5815332269350031
+STU_0294,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.20267289032370145,-1.1479566412549242
+STU_0352,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.9282211915687727,-0.5542863305566377
+STU_0384,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.2545408436110423,-1.941048099954817
+STU_0213,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.3120741846525998,-0.6651112173983834
+STU_0174,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.43389676729149,0.24287338456827098
+STU_0234,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.7907187656184517,-1.0615192803034506
+STU_0420,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,3.1954321425965198,0.41410659634336283
+STU_0108,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.7783452547556129,0.8467748480035149
+STU_0217,Portuguese,14,0,Persona 2: Steady Moderate Performers,0.35392404318655946,-0.9718034782818216
+STU_0180,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.8668754566014921,-0.8515432595786671
+STU_0438,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-2.156760860738555,0.23231883015409804
+STU_0400,Portuguese,16,0,Persona 2: Steady Moderate Performers,-0.3341403705607837,-0.7577417438192403
+STU_0354,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.6225259339347443,-1.3169646902598449
+STU_0170,Portuguese,12,0,Persona 2: Steady Moderate Performers,-2.0954299377279044,-1.4648834020036736
+STU_0245,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.09551684024828529,-1.0539278639440643
+STU_0210,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.2691766420072792,0.9785634720328273
+STU_0411,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.660959048434525,0.24508793731703782
+STU_0394,Portuguese,12,0,Persona 2: Steady Moderate Performers,-1.683779389213456,-0.7212825770550598
+STU_0147,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.6975506857236662,0.0659300365435328
+STU_0196,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.3265703937147162,-0.9786524360597962
+STU_0367,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.4742921286911292,0.12979043372192187
+STU_0396,Portuguese,16,3,Persona 3: Social & Lifestyle-Distracted Learners,0.9570568772124869,2.752420457253023
+STU_0369,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,1.3075353736430815,0.7499044059199934
+STU_0182,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.37357794765337876,1.9992156760265938
+STU_0409,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.0930425165382147,1.1511174762098066
+STU_0178,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.7437734023936937,-0.608437608168617
+STU_0236,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,1.4025273914637915,2.021881452884197
+STU_0199,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-0.586626479739373,0.8838495885236789
+STU_0218,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.4958951645925421,-1.896125732181996
+STU_0349,Portuguese,18,0,Persona 2: Steady Moderate Performers,-0.557514098174317,-0.7554119289482035
+STU_0190,Portuguese,15,0,Persona 2: Steady Moderate Performers,0.18947740057706938,-0.4346634915815478
+STU_0138,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.4876846471386442,0.3730699501806163
+STU_0169,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7963895052864799,0.21731216397799977
+STU_0176,Portuguese,10,0,Persona 2: Steady Moderate Performers,-1.0876107752249895,-0.7054667810614629
+STU_0414,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,0.19062035022167614,2.1580943542461455
+STU_0211,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.9643095247424156,0.9729596149531838
+STU_0134,Portuguese,15,0,Persona 2: Steady Moderate Performers,-1.2987544348808935,-0.6683432909850436
+STU_0228,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8273487502234882,0.5414730354509578
+STU_0426,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.6135437456205113,0.6513708639690329
+STU_0399,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.943835521607702,0.05727000433749445
+STU_0382,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8821212991975547,1.2667310544408745
+STU_0381,Portuguese,13,3,Persona 3: Social & Lifestyle-Distracted Learners,2.019898503392417,1.678349220949644
+STU_0183,Portuguese,18,0,Persona 2: Steady Moderate Performers,-1.93525721719763,-1.9029706094074257
+STU_0186,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.2702873634883683,-1.7188922804568336
+STU_0132,Portuguese,14,0,Persona 2: Steady Moderate Performers,0.1822139686710215,0.11583933609205137
+STU_0191,Portuguese,14,0,Persona 2: Steady Moderate Performers,-1.154868652178496,-1.606013304177638
+STU_0362,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.08179627508749461,-1.7440188715613083
+STU_0194,Portuguese,18,0,Persona 2: Steady Moderate Performers,-1.40087320170095,-0.4474503241396788
+STU_0128,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.9936684471972868,-1.918246898300733
+STU_0402,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.2757637683520971,-0.6324109353297132
+STU_0417,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.1770400218529278,1.256241229677684
+STU_0410,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-0.7819200162708406,0.7854886396922763
+STU_0153,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-2.323099809425455,0.8089903313058255
+STU_0115,Portuguese,19,0,Persona 2: Steady Moderate Performers,-2.52063994209505,-0.9194662055603898
+STU_0397,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.0059597253217443,-0.6069847946678215
+STU_0372,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-0.46618068881222674,0.6931482169718438
+STU_0237,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.24358104876509923,2.160632308672128
+STU_0225,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.7743364624914694,1.2986806323877966
+STU_0209,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.6871838443227856,0.6976979739043246
+STU_0428,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.2313125640157174,1.644632692594561
+STU_0216,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.719316555040418,1.3739983472030157
+STU_0389,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.1486480084285144,1.197946885944784
+STU_0110,Portuguese,8,2,Persona 1: High-Achieving Supported Scholars,-1.4445861495371135,0.9634721577600022
+STU_0151,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-2.0400961345036084,0.16466142633703956
+STU_0142,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-2.2558554798044343,-0.2122016312536796
+STU_0431,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.9774371882274934,-2.3896489097959437
+STU_0439,Portuguese,15,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.028861704462915496,-1.0091574726053552
+STU_0430,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.8376648385223061,0.18999150110797344
+STU_0188,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.2660534101350964,-0.006300289140470364
+STU_0192,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.5216698261734373,-1.0399632059067945
+STU_0137,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.765415456057951,-0.7966972498554995
+STU_0111,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.4917372836355296,1.5605838578839757
+STU_0208,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.001881106105387,1.0020406021106165
+STU_0224,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,0.17371341605311538,1.8677341094723146
+STU_0107,Portuguese,17,3,Persona 3: Social & Lifestyle-Distracted Learners,0.014144935160303814,2.37790703233945
+STU_0204,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.9983399680893568,0.5254272372872009
+STU_0436,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.6324532367069864,0.3156583330313311
+STU_0212,Portuguese,13,3,Persona 3: Social & Lifestyle-Distracted Learners,0.19601137886639725,2.4423863001999275
+STU_0207,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.9478910827327235,0.9568613165794307
+STU_0155,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.1157167396220025,1.8176787288670553
+STU_0120,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.5134085773701196,1.1321108704744691
+STU_0163,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.3938147233357374,0.04253952649970894
+STU_0167,Portuguese,14,0,Persona 2: Steady Moderate Performers,0.05997359676644319,-0.7628641003914185
+STU_0427,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.437464001897227,2.894180903014483
+STU_0231,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.370409111125211,0.18303956106175445
+STU_0239,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1877403721992048,-2.5711363071314812
+STU_0197,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.8818831535920144,0.5186070802676027
+STU_0133,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.1444695826140978,-1.0789432734788138
+STU_0114,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.4663712119740103,-0.7815013698363025
+STU_0141,Portuguese,17,0,Persona 2: Steady Moderate Performers,-0.4635743474191966,0.07117725976504542
+STU_0165,Portuguese,15,0,Persona 2: Steady Moderate Performers,0.18025183564139766,-1.0017487618506509
+STU_0187,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.062459651158548554,-1.20635199951736
+STU_0413,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.3049043309960244,1.5991948094827566
+STU_0374,Portuguese,17,3,Persona 3: Social & Lifestyle-Distracted Learners,1.6440768155199907,2.43562199051868
+STU_0355,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,3.7326399552253258,1.7714636123590337
+STU_0159,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.1428684135098202,1.7517691406631992
+STU_0160,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.8726397745189933,1.4772502765047568
+STU_0146,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7448724102882076,1.8249393098664348
+STU_0421,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.5826006259945954,0.49775525807395204
+STU_0429,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.5785957498494043,0.21627552114361887
+STU_0195,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.09347951828485618,-0.6113741385155804
+STU_0106,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.909301238760348,0.14097276333709519
+STU_0405,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.5408697671956824,-0.6352628918147742
+STU_0206,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.8182106272894525,0.4157843409123857
+STU_0221,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.8807834360184038,-1.0066978321160431
+STU_0179,Portuguese,14,0,Persona 2: Steady Moderate Performers,-1.3388042506731281,-0.5727073395784492
+STU_0150,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.5257277934689214,1.7452320925333846
+STU_0145,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-0.4066175974584011,0.2659015531322821
+STU_0222,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.1814159889114997,0.1989634429621717
+STU_0102,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-0.21908814184574757,0.5481230152198365
+STU_0415,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.949182043699664,1.625970861613917
+STU_0425,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.04737409430606,1.4315058992514897
+STU_0118,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.7722035606541056,-0.643261032983583
+STU_0198,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-1.2419152722240052,-0.16174496537827088
+STU_0202,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-0.5609024497251968,0.6765015356260522
+STU_0395,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.1290624892086396,0.8545020074683867
+STU_0412,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.26245945323437464,1.8609200049424994
+STU_0152,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.2191617873995617,1.0193779752520142
+STU_0129,Portuguese,15,0,Persona 2: Steady Moderate Performers,0.45544835201282396,-0.2799763896039266
+STU_0130,Portuguese,16,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2390599209272362,0.3659351279248339
+STU_0240,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.413703870532604,0.9651437430434283
+STU_0140,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.234234718491293,-1.3591294498164013
+STU_0247,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.3142503539828008,0.0448331266093369
+STU_0422,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.4347765650176314,0.010808015712676835
+STU_0416,Portuguese,15,3,Persona 3: Social & Lifestyle-Distracted Learners,0.14194352989523032,2.1090077449225246
+STU_0135,Portuguese,17,0,Persona 2: Steady Moderate Performers,-0.3014715739785044,0.008999164687300627
+STU_0383,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-2.2022202254400307,1.1996837004296255
+STU_0223,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.0520326436198055,0.01885891275546066
+STU_0440,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.6562872165899893,-0.6823554463876543
+STU_0244,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.4013408559490629,-1.3759694733473757
+STU_0238,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.529913606389469,2.959788901929743
+STU_0380,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-0.7292910286443426,0.5469833116838569
+STU_0201,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.1249144578118306,0.33996940592782793
+STU_0393,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,2.4102383039338893,1.9849360670790388
+STU_0433,Portuguese,11,0,Persona 2: Steady Moderate Performers,1.4318916563961193,-0.2902169419590209
+STU_0214,Portuguese,17,0,Persona 2: Steady Moderate Performers,-0.04153994943634518,0.25983197556222243
+STU_0246,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.3770044859536417,-3.2599177587119144
+STU_0203,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.9901149033950886,-0.3324236435784277
+STU_0488,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.6233345093729927,-0.2290710016499855
+STU_0465,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.6031893100057981,-0.7792978182158965
+STU_0444,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.7568851483102049,-2.2750432983130904
+STU_0446,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,0.7672235211569793,1.1335161161751133
+STU_0469,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.4339811221401066,-0.19790458258503454
+STU_0453,Portuguese,9,0,Persona 2: Steady Moderate Performers,0.22402774061328304,-1.4219772621579965
+STU_0608,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.0322392251676866,1.3395186740567118
+STU_0612,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.9247751881202941,-1.5777200913519178
+STU_0518,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.25418607460278186,-0.4839834827403262
+STU_0506,Portuguese,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.0163136073508268,-1.7735918908142558
+STU_0449,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,0.38092770575204316,2.3559735007842137
+STU_0497,Portuguese,11,0,Persona 2: Steady Moderate Performers,-1.9533789424195205,-1.4695382880160968
+STU_0451,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.09833306571240967,-1.8536617679361234
+STU_0452,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.2610487082152047,-2.17775788587981
+STU_0458,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.2942911248805202,-1.7016764268364162
+STU_0515,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.6328537641157905,0.5442257034675927
+STU_0447,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.308286447239233,0.23377992319309204
+STU_0613,Portuguese,0,3,Persona 3: Social & Lifestyle-Distracted Learners,4.156965911397508,-0.18002994795231528
+STU_0632,Portuguese,9,0,Persona 2: Steady Moderate Performers,1.5359902264962078,-0.9620397961046193
+STU_0594,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.6493290842583473,0.061298315465573294
+STU_0595,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.07301107532087701,-0.09204740604642682
+STU_0607,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.3798046888030949,1.2501158047692742
+STU_0591,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,2.1951511283382827,-0.4069066439543569
+STU_0601,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.2136853825358331,-0.06710336987510619
+STU_0623,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,4.179964352473437,1.3621506991855414
+STU_0473,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.6543974604365985,1.1525648501713297
+STU_0445,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.5930745929774349,-1.5666752613524522
+STU_0471,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-0.6466772044065593,0.19741911101542842
+STU_0603,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.5690529008239337,-1.5509440392207572
+STU_0466,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.13155786377637652,-0.5063861281531884
+STU_0486,Portuguese,8,0,Persona 2: Steady Moderate Performers,-0.033263394329849885,-2.0540519768812087
+STU_0487,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.04471609303279793,-1.978802133618732
+STU_0455,Portuguese,9,0,Persona 2: Steady Moderate Performers,1.0483157943986217,-0.7255224927177243
+STU_0484,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.23643207776095,-1.5047288442793814
+STU_0628,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,3.9162274745283234,1.3870268638041192
+STU_0462,Portuguese,13,0,Persona 2: Steady Moderate Performers,-1.5369201901063012,-2.227244412519448
+STU_0460,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.5814234406890465,-2.087366128875379
+STU_0443,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.34175898624685375,-2.030851909644303
+STU_0461,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,1.666959347029668,-0.5821434048640487
+STU_0442,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.8171138679126103,-2.089176002986787
+STU_0454,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.316920101852877,-0.39429189738635606
+STU_0602,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.5327423764536303,-0.21613371782072865
+STU_0565,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.9791849036331208,-0.7577109424764613
+STU_0597,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.2966794970333094,-0.5361198787998627
+STU_0468,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.7573254883514865,-0.6445716407535891
+STU_0596,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.2131121126542519,-0.6429221797269035
+STU_0615,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-2.3719695922783304,0.5821554091277598
+STU_0448,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.9221832771063161,0.3154512165624169
+STU_0464,Portuguese,12,0,Persona 2: Steady Moderate Performers,1.2153082200592829,-0.2245833584219699
+STU_0480,Portuguese,16,0,Persona 2: Steady Moderate Performers,-1.162913956334457,-0.9880360011353996
+STU_0617,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.2039614345845715,-0.6481124078518243
+STU_0593,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.402188766404566,0.9506103318344586
+STU_0456,Portuguese,14,0,Persona 2: Steady Moderate Performers,-1.6942291901272741,-1.1512310017725356
+STU_0478,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.08848460990906142,-1.6540321620705667
+STU_0598,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0476020763374123,1.338793940870491
+STU_0459,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.4711159562677858,-3.245086729444021
+STU_0528,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.24095915810527485,-0.9892315520097292
+STU_0585,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.2542529305572696,-0.6987359089985138
+STU_0510,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.181709401290795,-1.489567817508344
+STU_0450,Portuguese,9,0,Persona 2: Steady Moderate Performers,0.3649523153970385,-2.0794123208095847
+STU_0467,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.16648319287450283,-0.3245411004325853
+STU_0498,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.6447711776291939,-0.5642130013263335
+STU_0511,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.14049003042028693,-0.3496243815200776
+STU_0490,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.3320143511623252,-0.6347591803729677
+STU_0554,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,-0.3538946694173555,-1.413717145179908
+STU_0582,Portuguese,9,0,Persona 2: Steady Moderate Performers,-0.41968300790777535,-2.8382168785631126
+STU_0645,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.7121453107053477,-0.9904172644832371
+STU_0543,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.7048988234017731,-2.3252098604880747
+STU_0584,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.399516889771482,-0.9829794370982073
+STU_0457,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.9262618963226731,-1.293574180216021
+STU_0526,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,3.194500293207412,-0.5283683350298551
+STU_0476,Portuguese,9,0,Persona 2: Steady Moderate Performers,0.9183057800282362,-0.6915971658291196
+STU_0494,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.7604983100267712,0.29671559253101626
+STU_0475,Portuguese,14,0,Persona 2: Steady Moderate Performers,0.9149558748699275,-0.9981127932774175
+STU_0638,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.3542334670067129,1.3728864277802644
+STU_0489,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.8596120246954443,-1.402046087252266
+STU_0491,Portuguese,16,0,Persona 2: Steady Moderate Performers,0.045888965716887,-0.04874108845187919
+STU_0633,Portuguese,7,3,Persona 3: Social & Lifestyle-Distracted Learners,5.007322820351526,1.0268449217044253
+STU_0619,Portuguese,13,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0074574268791525,2.2425860979807264
+STU_0630,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,2.2952716232460055,0.6309105023225763
+STU_0485,Portuguese,14,0,Persona 2: Steady Moderate Performers,-1.9045789865188587,-2.3998229782321876
+STU_0587,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.7713821416895055,-0.5238524082595026
+STU_0505,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.9191789346340293,-1.3172642398172616
+STU_0589,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.504450462680628,1.0677842131395925
+STU_0539,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.6334097655974782,-2.1375326910503634
+STU_0624,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1992330231062183,-0.774053623813733
+STU_0474,Portuguese,18,0,Persona 2: Steady Moderate Performers,-1.2757989675133403,-1.8995850673200891
+STU_0514,Portuguese,17,0,Persona 2: Steady Moderate Performers,-1.6087009140307698,-0.9599906050791525
+STU_0524,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.5047946883011732,-2.135864481542455
+STU_0544,Portuguese,7,0,Persona 2: Steady Moderate Performers,0.4717422335637429,-2.6184338656441435
+STU_0492,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.5668735082331657,-0.7005842233620854
+STU_0493,Portuguese,7,0,Persona 2: Steady Moderate Performers,0.883644295432213,0.05684691311960915
+STU_0576,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.6135077053984024,-0.6840057494697331
+STU_0472,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-0.8433555108859933,2.0475300771592195
+STU_0477,Portuguese,15,0,Persona 2: Steady Moderate Performers,1.1096605889384115,-0.07879755359043408
+STU_0560,Portuguese,8,2,Persona 1: High-Achieving Supported Scholars,0.2821573675735197,-0.07010774312764828
+STU_0604,Portuguese,0,0,Persona 2: Steady Moderate Performers,-0.1538948911213254,-2.6243463896762655
+STU_0499,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.5328477992385309,-1.7831101207030526
+STU_0470,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.9019548473413633,-0.6113495769798203
+STU_0495,Portuguese,8,2,Persona 1: High-Achieving Supported Scholars,-0.6088706684103623,1.347676205224211
+STU_0662,Portuguese,6,3,Persona 3: Social & Lifestyle-Distracted Learners,2.1797985411012886,3.4606814840726114
+STU_0482,Portuguese,8,2,Persona 1: High-Achieving Supported Scholars,-1.6479940505756199,-0.13121002855160016
+STU_0643,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-2.066677094735809,1.4317386003421955
+STU_0519,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.5452077605203763,-0.11424236521592093
+STU_0618,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.18877708596140458,-0.5541013559361556
+STU_0512,Portuguese,9,0,Persona 2: Steady Moderate Performers,0.2511192187624203,-0.7618748481265649
+STU_0502,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-0.8789160056891113,1.236266744754971
+STU_0639,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,3.278102857420586,2.6341577472247772
+STU_0631,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.457511114805793,-0.9327257895474764
+STU_0614,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.5832298286406763,-1.1369236151526352
+STU_0500,Portuguese,16,0,Persona 2: Steady Moderate Performers,-1.317335491507954,-1.519803204777598
+STU_0620,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,0.34707242002462485,2.141810064606762
+STU_0592,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.1141658966246593,-0.36085962567929797
+STU_0600,Portuguese,14,0,Persona 2: Steady Moderate Performers,0.2343960408148916,0.550969532165625
+STU_0599,Portuguese,12,0,Persona 2: Steady Moderate Performers,0.33818493441072317,-0.9519019685504273
+STU_0479,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.22685543145292486,-0.44911334557376364
+STU_0501,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.41045364951511687,0.3745993251186643
+STU_0530,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.3409027657079264,0.1691133608683405
+STU_0513,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.7907187656184517,-1.0615192803034506
+STU_0496,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-0.37319591062951935,2.2065258584465104
+STU_0627,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.3619658057474875,0.32929335811331745
+STU_0629,Portuguese,12,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0048947559523485,0.03644201025541307
+STU_0640,Portuguese,8,3,Persona 3: Social & Lifestyle-Distracted Learners,1.9748578038975966,1.7950530219785992
+STU_0537,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.5317870994277645,1.65621980929057
+STU_0611,Portuguese,11,0,Persona 2: Steady Moderate Performers,-0.4630428292609402,-0.4563643220460785
+STU_0525,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.6154429722461005,-1.2938737297734377
+STU_0520,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-0.6208833474401699,1.1471906705119583
+STU_0616,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.38084293587750595,-0.5902609731429193
+STU_0636,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.6025088006720241,-0.10083621422561269
+STU_0668,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.931300712907085,-1.308589152489414
+STU_0641,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.07441525587753918,-2.6063957314744433
+STU_0504,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.5788018449365575,-0.964915291039409
+STU_0463,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.6973445906365134,-1.115260775639495
+STU_0610,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.7878765468824065,-0.09322968218745863
+STU_0517,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1772353367998831,-1.8790277391594614
+STU_0625,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,2.6974961252370377,1.057455942778482
+STU_0644,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.2544387884953112,-2.9934698056870053
+STU_0621,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.3852641490475086,-1.1149908170215896
+STU_0658,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.0063331284647592,-1.1889723394450111
+STU_0481,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.8807834360184038,-1.0066978321160431
+STU_0634,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.7670378492088203,-1.5880312884151249
+STU_0606,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.2841967447839693,0.7509369682018295
+STU_0609,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,2.3429281160009165,-0.5807968405231337
+STU_0646,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.986597009460276,-1.5840875751815233
+STU_0650,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1693514404007752,-1.355701400480898
+STU_0670,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.6409254892439472,-2.0341154632301266
+STU_0656,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.6434591599835648,0.28004678901655206
+STU_0605,Portuguese,8,3,Persona 3: Social & Lifestyle-Distracted Learners,1.6107968921835711,0.054497280442462645
+STU_0669,Portuguese,9,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.3711214462135946,-2.059541603892018
+STU_0483,Portuguese,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.1567903320251107,-0.8190388337355452
+STU_0527,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.410399689084108,-1.8285361999176801
+STU_0672,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.5324845076160103,-1.0213384451361145
+STU_0542,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.6071942731327327,2.257467975940844
+STU_0649,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,3.576868394756151,2.4662095059887017
+STU_0666,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,2.37587723464184,-0.7914004768099853
+STU_0637,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,1.024457268850237,0.710356217806544
+STU_0661,Portuguese,9,0,Persona 2: Steady Moderate Performers,1.0091178157164502,-0.2827094362844309
+STU_0665,Portuguese,10,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.71769154252129,-0.9197789972162012
+STU_0559,Portuguese,8,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.7989101644636876,-2.3483666177079976
+STU_0586,Portuguese,7,0,Persona 2: Steady Moderate Performers,0.6258229462077053,-2.0210449174501184
+STU_0548,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.6337945126922604,-1.5245415284834805
+STU_0503,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.41093675551267284,-3.0235750490289792
+STU_0523,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.10095295443792505,-0.5538942394672414
+STU_0535,Portuguese,0,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0638902192442516,0.283284077236132
+STU_0556,Portuguese,8,0,Persona 2: Steady Moderate Performers,0.4563666415472462,-1.235201308670118
+STU_0532,Portuguese,9,0,Persona 2: Steady Moderate Performers,-0.7744922410009643,-0.8979277721236775
+STU_0540,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.6784541951528319,-2.033789463077298
+STU_0562,Portuguese,7,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.2614621720067802,-2.0666804977329405
+STU_0567,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.45373819988466474,-0.39208834576595014
+STU_0531,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-1.0380924360393766,0.06931557863086935
+STU_0574,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.4632263680102627,-1.129384823675455
+STU_0572,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-1.3358958962141416,2.022957576648465
+STU_0663,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-1.1881499951687082,1.8130671528716147
+STU_0533,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-1.4884826439936252,0.5581752458260948
+STU_0546,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,0.7228839733706884,-2.006117608414935
+STU_0660,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,3.7426059983325817,1.2599599742539411
+STU_0652,Portuguese,14,2,Persona 1: High-Achieving Supported Scholars,-0.8659696590604199,1.6987693704843763
+STU_0622,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,1.9329679143327365,-0.3292359493336373
+STU_0566,Portuguese,10,0,Persona 2: Steady Moderate Performers,-1.1518696974268468,-1.4708076319411834
+STU_0577,Portuguese,13,0,Persona 2: Steady Moderate Performers,0.35667949035107605,0.24743220468973637
+STU_0555,Portuguese,0,0,Persona 2: Steady Moderate Performers,-0.7985273728332251,-1.1405057203306146
+STU_0561,Portuguese,10,0,Persona 2: Steady Moderate Performers,0.3956166291979021,-2.372457617711287
+STU_0583,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.300380970176625,-1.6728471432428822
+STU_0534,Portuguese,18,2,Persona 1: High-Achieving Supported Scholars,-1.5927902575200177,0.9113693779862616
+STU_0522,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.173496327610933,-1.129177707206541
+STU_0573,Portuguese,11,0,Persona 2: Steady Moderate Performers,0.0602547202208893,-1.7486737575737314
+STU_0564,Portuguese,12,0,Persona 2: Steady Moderate Performers,-1.2143058232490966,-1.9509226188336437
+STU_0579,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,3.5972890775205904,-2.6849736880938955
+STU_0549,Portuguese,15,0,Persona 2: Steady Moderate Performers,-1.9319221742687522,-1.1983931620478139
+STU_0626,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,0.49874210712844447,1.1500818851086214
+STU_0570,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.8460265861232755,0.10547519583763305
+STU_0521,Portuguese,12,2,Persona 1: High-Achieving Supported Scholars,-1.2987098009312081,1.28939542189871
+STU_0538,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-0.9966227679992509,-0.0957138576534344
+STU_0659,Portuguese,14,0,Persona 2: Steady Moderate Performers,-0.13181112969521203,-1.7848333747804952
+STU_0575,Portuguese,18,0,Persona 2: Steady Moderate Performers,-1.6315212548097011,-1.9263611194512498
+STU_0552,Portuguese,15,0,Persona 2: Steady Moderate Performers,0.476344175629445,-0.33297361962174143
+STU_0571,Portuguese,13,2,Persona 1: High-Achieving Supported Scholars,-0.7634087865959934,0.4798289410906744
+STU_0541,Portuguese,15,2,Persona 1: High-Achieving Supported Scholars,-1.615343905223554,1.4743314715529845
+STU_0509,Portuguese,13,0,Persona 2: Steady Moderate Performers,-0.6507558236229163,-1.4116062857630094
+STU_0647,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.3070101984462223,0.1750093964676351
+STU_0664,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.8526924682084867,1.5362591401448322
+STU_0507,Portuguese,9,0,Persona 2: Steady Moderate Performers,0.5118231359731775,-2.678069589842665
+STU_0568,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.17021201603147518,-0.3274786538655801
+STU_0550,Portuguese,0,3,Persona 3: Social & Lifestyle-Distracted Learners,0.9272220505669647,1.3497331286830394
+STU_0654,Portuguese,10,0,Persona 2: Steady Moderate Performers,1.19833338480201,-0.6576292963455849
+STU_0529,Portuguese,12,0,Persona 2: Steady Moderate Performers,-1.028560423681037,-0.8328076355472663
+STU_0508,Portuguese,9,0,Persona 2: Steady Moderate Performers,1.3780007171414608,-0.5644879893479903
+STU_0557,Portuguese,17,2,Persona 1: High-Achieving Supported Scholars,-2.2551681831366825,1.4568651914466704
+STU_0545,Portuguese,12,0,Persona 2: Steady Moderate Performers,-0.6111400385795976,-1.897861813242647
+STU_0580,Portuguese,9,0,Persona 2: Steady Moderate Performers,0.43924120650536463,-2.4068073608066425
+STU_0558,Portuguese,14,3,Persona 3: Social & Lifestyle-Distracted Learners,0.23036628892158242,2.5519858865577594
+STU_0569,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.261995028067851,0.4891820231325034
+STU_0516,Portuguese,9,3,Persona 3: Social & Lifestyle-Distracted Learners,1.150191053631546,0.13761455117201418
+STU_0657,Portuguese,19,2,Persona 1: High-Achieving Supported Scholars,-0.8475409547827816,2.4649018772518536
+STU_0648,Portuguese,0,0,Persona 2: Steady Moderate Performers,1.5090567362273009,-1.6285805677786522
+STU_0635,Portuguese,16,2,Persona 1: High-Achieving Supported Scholars,-1.3383702199242122,-0.18208776350540617
+STU_0667,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,1.9760198395988795,-2.686967738646106
+STU_0651,Portuguese,0,1,Persona 4: High-Risk Chronic Failure & Absence Cohort,2.8620518767248524,0.5094593646253491
+STU_0547,Portuguese,15,0,Persona 2: Steady Moderate Performers,-0.7546586464875665,-0.3548197977188219
+STU_0536,Portuguese,11,2,Persona 1: High-Achieving Supported Scholars,-1.1577571213177456,0.6497214029423473
+STU_0551,Portuguese,10,2,Persona 1: High-Achieving Supported Scholars,-0.21929309538658298,1.5886156935328235
+STU_0581,Portuguese,10,0,Persona 2: Steady Moderate Performers,-0.5323867022302724,-0.8496600457280802
+STU_0578,Portuguese,16,0,Persona 2: Steady Moderate Performers,-0.879840454460397,-0.47524529371002905
+STU_0563,Portuguese,9,0,Persona 2: Steady Moderate Performers,-0.586852085201081,-2.4698784283819513
+STU_0642,Portuguese,10,3,Persona 3: Social & Lifestyle-Distracted Learners,2.457069443277152,0.9352943657266236
+STU_0655,Portuguese,11,3,Persona 3: Social & Lifestyle-Distracted Learners,1.0033411917954818,0.5353403476494977

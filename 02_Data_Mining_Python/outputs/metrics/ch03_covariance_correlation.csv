@@ -1,0 +1,8 @@
+attr_a,attr_b,mean_a,mean_b,covariance,pearson_r,direction
+G1,G2,11.2136,11.2462,8.4081,0.8587,Positive
+G2,G3,11.2462,11.342,11.5518,0.9107,Positive
+G1,G3,11.2136,11.342,9.3206,0.8091,Positive
+failures,G3,0.2644,11.342,-0.9707,-0.3831,Negative
+absences,G3,4.4349,11.342,-1.0951,-0.0457,Negative
+studytime,G3,1.9703,11.342,0.5207,0.1616,Positive
+Medu,G3,2.6034,11.342,0.8751,0.2015,Positive

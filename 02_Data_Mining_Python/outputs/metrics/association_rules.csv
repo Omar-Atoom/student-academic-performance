@@ -1,0 +1,15 @@
+antecedent,consequent,support,confidence,lift,conviction,rule_count
+failures>=1 AND subject=Math,Outcome=Fail,0.0498,0.6265,2.8438,2.088,52
+failures>=1 AND romantic=yes,Outcome=Fail,0.0489,0.622,2.8231,2.062,51
+failures>=1 AND goout_high,Outcome=Fail,0.0498,0.6118,2.7769,2.008,52
+failures>=1 AND studytime<=1,Outcome=Fail,0.046,0.6,2.7235,1.949,48
+absences<10 AND failures>=1,Outcome=Fail,0.0738,0.5746,2.6083,1.833,77
+alcohol_high AND failures>=1,Outcome=Fail,0.0402,0.5526,2.5085,1.743,42
+failures>=1 AND parent_edu_low,Outcome=Fail,0.0402,0.5526,2.5085,1.743,42
+failures>=1,Outcome=Fail,0.0967,0.5519,2.5052,1.74,101
+failures>=1 AND studytime=2,Outcome=Fail,0.0421,0.5432,2.4657,1.707,44
+higher_ed=no,Outcome=Fail,0.0441,0.5169,2.3461,1.614,46
+failures>=1 AND subject=Portuguese,Outcome=Fail,0.0469,0.49,2.2242,1.529,49
+goout_high AND subject=Math,Outcome=Fail,0.0603,0.4532,2.0573,1.426,63
+parent_edu_high AND studytime>=3,Outcome=HighPerformer,0.0479,0.4762,1.691,1.371,50
+failures=0 AND studytime>=3,Outcome=HighPerformer,0.0891,0.4604,1.6349,1.331,93
