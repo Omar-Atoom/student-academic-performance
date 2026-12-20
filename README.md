@@ -30,7 +30,7 @@
   - `src/` — Modular Python pipeline, theory stats, ML training, and doc/slide generators
   - `notebooks/` — Executed 8-step KDD walkthrough (`Student_Performance_KDD_Walkthrough.ipynb`)
   - `outputs/` — 14 300-DPI PNG figures, live UI screenshots, saved `.joblib` models, and metrics
-- `frontend/` — Interactive Next.js (`React` + `Tailwind CSS` + `Recharts`) web application deployed live on Vercel (`https://student-academic-performance-five.vercel.app`)
+- `frontend/` — Interactive Next.js (`React` + `Tailwind CSS` + `Recharts`) web application deployed live on Render (`https://student-academic-performance-hz87.onrender.com`)
 - `03_Course_Templates_Archive/` — Original blank university templates, sample report, and course guidelines (`guide project/`)
 
 ---
@@ -44,6 +44,6 @@
 # 2. Run automated unit tests (Ch02 formulas, leakage prevention, saved model checks)
 .\.venv\Scripts\python.exe -m unittest 02_Data_Mining_Python\src\test_theory_and_pipeline.py -v
 
-# 3. Run the interactive Next.js web app locally (live URL: https://student-academic-performance-five.vercel.app)
+# 3. Run the interactive Next.js web app locally (live URL: https://student-academic-performance-hz87.onrender.com)
 cd frontend; npm install; npm run dev
 ```

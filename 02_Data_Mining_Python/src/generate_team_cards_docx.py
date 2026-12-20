@@ -31,7 +31,7 @@ BLUE_BG_HEX = "EFF6FF"
 BLUE_BORDER_HEX = "3B82F6"
 SCRIPT_BG_HEX = "ECFDF5"
 AMBER_BG_HEX = "FFFBEB"
-LIVE_DEMO_URL = "https://student-academic-performance-five.vercel.app"
+LIVE_DEMO_URL = "https://student-academic-performance-hz87.onrender.com"
 
 CARDS: List[Dict] = [
     {
@@ -477,8 +477,8 @@ TECH_STACK_ITEMS: List[Tuple[str, str, str]] = [
     ),
     (
         "3. النشر الحي (Hosting)",
-        "Vercel",
-        f"دورها: استضافة الموقع الحي على رابط دائم وسريع:\n{LIVE_DEMO_URL}",
+        "Render (24/7 + UptimeRobot)",
+        f"دورها: استضافة الموقع الحي على رابط دائم يعمل على كل الهواتف (Android وiOS) بدون VPN:\n{LIVE_DEMO_URL}",
     ),
 ]
 

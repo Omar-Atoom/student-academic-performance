@@ -1,7 +1,7 @@
 # دليل المناقشة النهائي — Obsidian Dark Glass SaaS (Overview + 6 تبويبات تفاعلية)
 
 **المساق:** تنقيب البيانات (`10014412611` — الشعبة `1`) | **المدرس:** د. جواد الرواشدة  
-**الموقع الحي:** https://student-academic-performance-five.vercel.app  
+**الموقع الحي:** https://student-academic-performance-hz87.onrender.com  
 **العرض التقديمي:** [`Presentation_Student_Performance.pptx`](./Presentation_Student_Performance.pptx) (**9 شرائح**)  
 **بطاقات الوورد للموبايل (مع صفحات القوانين المكبّرة + جدول تعريف كل رمز):** [`team_cards_word/`](./team_cards_word/)
 

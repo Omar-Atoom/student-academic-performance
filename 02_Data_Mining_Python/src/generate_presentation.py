@@ -29,7 +29,7 @@ BLUE = RGBColor(0x3B, 0x82, 0xF6)
 SILVER = RGBColor(0xE4, 0xE4, 0xE7)
 
 TOTAL_SLIDES = 9
-LIVE_URL = "https://student-academic-performance-five.vercel.app"
+LIVE_URL = "https://student-academic-performance-hz87.onrender.com"
 
 TEAM_ROWS = [
     ("1", "Omar Ibrahim Atoom", "232414", "Overview", "Slides 1, 2, 9"),
@@ -390,7 +390,7 @@ def generate_presentation(output_path: Path | None = None) -> Path:
     for line in [
         "تحليل البيانات والنماذج: Python (pandas, scikit-learn) على بيانات UCI •",
         "الموقع التفاعلي: Next.js + React + Tailwind CSS + Recharts •",
-        "الاستضافة والنشر الحي: Vercel (بدون خوادم أو قواعد بيانات إضافية) •",
+        "الاستضافة والنشر الحي: Render (يعمل على كل الهواتف بدون VPN) •",
         f"{LIVE_URL} :Live Link •",
     ]:
         sp = stf.add_paragraph()
