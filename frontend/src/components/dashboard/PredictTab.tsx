@@ -443,7 +443,7 @@ export function PredictTab({
                 decimals={1}
                 suffix="%"
                 accent={accent}
-                unitLabel="AT-RISK"
+                unitLabel="RISK %"
               />
             </div>
           </div>

@@ -441,8 +441,11 @@ export function ModelsTab({
                 <span className="rounded-full border border-rose-500/35 bg-rose-500/15 px-3 py-1 font-mono text-rose-300">
                   يحتاجون مساعدة: <strong>{batchResult.high_risk_count}</strong>
                 </span>
-                <span className="rounded-full border border-emerald-500/35 bg-emerald-500/15 px-3 py-1 font-mono text-emerald-300">
-                  متوسط G3: <strong>{batchResult.mean_pred_g3}</strong>
+                <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/35 bg-emerald-500/15 px-3 py-1 text-emerald-300">
+                  <span>متوسط</span>
+                  <span dir="ltr" className="font-mono font-bold">
+                    G3: {batchResult.mean_pred_g3}
+                  </span>
                 </span>
               </div>
 

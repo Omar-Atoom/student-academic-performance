@@ -212,7 +212,12 @@ export function SubjectsTab({
             {stats.passed.toLocaleString()}
           </div>
           <div className="text-xs text-zinc-300">
-            Math ≥ {mathPassMark} • Portuguese ≥ {porPassMark}
+            {[
+              includeMath ? `Math ≥ ${mathPassMark}` : null,
+              includePor ? `Portuguese ≥ ${porPassMark}` : null,
+            ]
+              .filter(Boolean)
+              .join(" • ")}
           </div>
         </SpotlightCard>
         <SpotlightCard accentColor={ACCENT} className="p-4">

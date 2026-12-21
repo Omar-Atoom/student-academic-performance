@@ -172,7 +172,7 @@ export function buildRecommendations(input: StudentFeaturesInput, predG3: number
     recs.push("Recommend enrolling in extra school educational support immediately.");
   }
   if (recs.length === 0) {
-    if (predG3 >= 14) {
+    if (predG3 >= 13 || riskProb < 0.2) {
       recs.push("Strong performance expected: encourage enrichment or advanced coursework.");
     } else {
       recs.push("Steady performance: maintain study habits and monitor upcoming quizzes.");
@@ -194,13 +194,9 @@ export function predictSingle(input: StudentFeaturesInput) {
   const logit = dot(vec, model.binary.coef) + model.binary.intercept;
   const riskProb = 1 / (1 + Math.exp(-logit));
 
-  // 3-tier multinomial logistic regression
-  const logits = model.tier3.classes.map((_, idx) => dot(vec, model.tier3.coef[idx]) + model.tier3.intercept[idx]);
-  let bestIdx = 0;
-  for (let i = 1; i < logits.length; i++) {
-    if (logits[i] > logits[bestIdx]) bestIdx = i;
-  }
-  const riskTier = model.tier3.classes[bestIdx] as "High Risk" | "Medium Risk" | "Low Risk";
+  // Derive risk tier directly from riskProb so Risk %, Status pill & batch counts always align
+  const riskTier: "High Risk" | "Medium Risk" | "Low Risk" =
+    riskProb >= 0.5 ? "High Risk" : riskProb >= 0.25 ? "Medium Risk" : "Low Risk";
 
   // Ridge regression for G3 clipped to [0, 20]
   const rawG3 = dot(vec, model.regression.coef) + model.regression.intercept;

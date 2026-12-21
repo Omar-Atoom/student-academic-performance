@@ -398,7 +398,7 @@ export default function DashboardPage() {
       <div className="min-h-screen pb-24 lg:pb-10 lg:pr-[76px]">
         {/* Sticky Obsidian Glass Top Shell */}
         <header className="sticky top-0 z-30 border-b border-white/15 bg-[#0F1117]/90 backdrop-blur-xl">
-          <div className="mx-auto max-w-7xl px-4 py-3 sm:px-6">
+          <div className="mx-auto max-w-7xl px-4 py-3.5 sm:px-6">
             <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
               <button
                 type="button"
